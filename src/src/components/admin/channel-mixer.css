@@ -1,0 +1,686 @@
+/* CHANNEL MIXER · consola de módulos.
+   Liquid Glass + controladora DJ. Reutiliza --cc-vidrio y --cc-luz (faders VIDRIO y LUZ)
+   y el LED .dj-led de dj-control-center.css. Solo anima transform y opacity. */
+
+.dj-mezcladora {
+  padding: 18px;
+}
+.dj-mezcla-cab {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px 20px;
+  margin-bottom: 16px;
+}
+.dj-mezcla-cab h2 {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  color: var(--cc-acento);
+}
+.dj-mezcla-cab p {
+  margin-top: 2px;
+  max-width: 46em;
+  font-size: 12px;
+  color: var(--cc-suave);
+}
+.dj-leyenda-led {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  list-style: none;
+  font-size: 11px;
+  color: var(--cc-suave);
+}
+.dj-leyenda-led li {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+/* ---------- Rejilla: 1 · 2 · 3 · 4 columnas (12 módulos = filas completas) ---------- */
+.mx-rejilla {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 600px) {
+  .mx-rejilla {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 980px) {
+  .mx-rejilla {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1360px) {
+  .mx-rejilla {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* ---------- Módulo de cristal ---------- */
+.mx-canal {
+  --tono: #22d3ee;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 14px 16px 14px;
+  overflow: hidden;
+  border: 1px solid rgb(255 255 255 / 0.1);
+  border-radius: 22px;
+  background:
+    radial-gradient(120% 90% at 0% 0%, color-mix(in srgb, var(--tono) 15%, transparent), transparent 62%),
+    linear-gradient(165deg, rgb(255 255 255 / 0.075), rgb(255 255 255 / 0.012) 45%),
+    rgb(7 10 28 / 0.58);
+  -webkit-backdrop-filter: blur(calc(6px + var(--cc-vidrio) * 120px)) saturate(165%);
+  backdrop-filter: blur(calc(6px + var(--cc-vidrio) * 120px)) saturate(165%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.17),
+    inset 0 -1px 0 rgb(0 0 0 / 0.4),
+    0 20px 32px -24px rgb(0 0 0 / 0.95),
+    0 0 calc(var(--cc-luz) * 28px) -18px var(--tono);
+  transition:
+    transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+  animation: mx-entra 0.7s cubic-bezier(0.2, 0.75, 0.2, 1) backwards;
+  animation-delay: calc(var(--n) * 45ms);
+}
+/* Filo de luz superior, teñido con el color del módulo */
+.mx-canal::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 22px auto;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in srgb, var(--tono) calc(var(--cc-luz) * 80%), rgb(255 255 255 / 0.5)),
+    transparent
+  );
+  opacity: 0.85;
+}
+/* Reflejo que cruza el cristal al pasar el cursor */
+.mx-canal::after {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(105deg, transparent 38%, rgb(255 255 255 / 0.1) 50%, transparent 62%);
+  transform: translateX(-130%);
+  transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+@media (hover: hover) {
+  .mx-canal:hover {
+    transform: translateY(-3px);
+    border-color: color-mix(in srgb, var(--tono) 42%, rgb(255 255 255 / 0.1));
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.22),
+      inset 0 -1px 0 rgb(0 0 0 / 0.4),
+      0 28px 38px -24px rgb(0 0 0 / 0.95),
+      0 0 calc(var(--cc-luz) * 38px) -14px var(--tono);
+  }
+  .mx-canal:hover::after {
+    transform: translateX(130%);
+  }
+}
+.mx-canal:focus-within {
+  border-color: color-mix(in srgb, var(--tono) 55%, transparent);
+}
+.mx-canal[data-ultimo="true"] {
+  border-color: color-mix(in srgb, var(--tono) 50%, transparent);
+}
+
+@keyframes mx-entra {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+}
+
+/* ---------- Cabecera: número y LED ---------- */
+.mx-cab {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 12px;
+}
+.mx-num {
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  color: color-mix(in srgb, var(--tono) 75%, #fff);
+}
+.mx-canal .dj-led {
+  margin-right: 2px;
+}
+
+/* ---------- Identidad: icono, nombre, descripción ---------- */
+.mx-id {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+}
+.mx-icono {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  color: var(--tono);
+  border: 1px solid color-mix(in srgb, var(--tono) 38%, transparent);
+  background:
+    linear-gradient(160deg, rgb(255 255 255 / 0.16), transparent 55%),
+    color-mix(in srgb, var(--tono) 14%, rgb(8 11 30 / 0.5));
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.22),
+    0 0 calc(var(--cc-luz) * 18px) -6px var(--tono);
+}
+.mx-nombre {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #fff;
+}
+.mx-desc {
+  margin-top: 3px;
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: var(--cc-suave);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.cc-sin-ayudas .mx-desc {
+  display: none;
+}
+
+/* ---------- Lectura principal ---------- */
+.mx-lectura {
+  display: grid;
+  gap: 2px;
+}
+.mx-dato {
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #fff;
+  overflow-wrap: anywhere;
+}
+.mx-nota {
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: #c4c8ce;
+}
+.mx-ultimo {
+  justify-self: start;
+  margin-top: 4px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: color-mix(in srgb, var(--tono) 70%, #fff);
+  background: color-mix(in srgb, var(--tono) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--tono) 30%, transparent);
+}
+
+/* ---------- Cuerpo: visualización + tabla ---------- */
+.mx-cuerpo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 10px;
+  min-width: 0;
+}
+.mx-vis {
+  display: grid;
+  gap: 6px;
+  padding: 10px 10px 8px;
+  border: 1px solid rgb(255 255 255 / 0.06);
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgb(0 0 0 / 0.28), rgb(0 0 0 / 0.12));
+  box-shadow: inset 0 1px 6px rgb(0 0 0 / 0.45);
+}
+.mx-leyenda {
+  font-size: 10.5px;
+  line-height: 1.3;
+  color: var(--cc-suave);
+}
+
+/* Barras verticales: actividad por día y espectro por hora */
+.mx-barras {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 46px;
+}
+.mx-barras i {
+  flex: 1;
+  min-width: 2px;
+  height: 100%;
+  border-radius: 3px 3px 1px 1px;
+  background: linear-gradient(to top, color-mix(in srgb, var(--tono) 85%, #000), var(--tono) 60%, color-mix(in srgb, var(--tono) 55%, #fff));
+  opacity: 0.88;
+  transform-origin: bottom;
+  transform: scaleY(var(--h));
+  transition: transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
+  animation: mx-sube 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  animation-delay: calc(var(--i) * 14ms + 250ms);
+}
+.mx-barras i[data-pico="true"] {
+  opacity: 1;
+  box-shadow: 0 0 calc(var(--cc-luz) * 10px) var(--tono);
+}
+@keyframes mx-sube {
+  from {
+    transform: scaleY(0.04);
+  }
+}
+
+/* Forma de onda espejada */
+.mx-onda {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 46px;
+}
+.mx-onda i {
+  flex: 1;
+  min-width: 2px;
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--tono) 55%, #fff), var(--tono) 50%, color-mix(in srgb, var(--tono) 55%, #fff));
+  opacity: 0.85;
+  transform: scaleY(var(--h));
+  transition: transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
+  animation: mx-onda 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  animation-delay: calc(var(--i) * 14ms + 250ms);
+}
+@keyframes mx-onda {
+  from {
+    transform: scaleY(0.05);
+  }
+}
+
+/* Curva de evolución */
+.mx-curva {
+  position: relative;
+  height: 46px;
+  animation: mx-barrido 1s cubic-bezier(0.3, 0.7, 0.2, 1) 0.25s backwards;
+}
+.mx-curva svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.mx-curva-base {
+  stroke: rgb(255 255 255 / 0.1);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.mx-curva-linea {
+  fill: none;
+  stroke: var(--tono);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  filter: drop-shadow(0 0 calc(var(--cc-luz) * 5px) var(--tono));
+}
+.mx-punto {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow:
+    0 0 0 3px color-mix(in srgb, var(--tono) 45%, transparent),
+    0 0 calc(var(--cc-luz) * 10px) var(--tono);
+}
+@keyframes mx-barrido {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/* Ecualizador de columnas segmentadas */
+.mx-eq {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+.mx-eq-col {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+.mx-eq-num {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+}
+.mx-eq-seg {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 2px;
+  width: 100%;
+  max-width: 26px;
+  height: 44px;
+}
+.mx-eq-seg span {
+  flex: 1;
+  border-radius: 2px;
+  background: rgb(255 255 255 / 0.08);
+  transition:
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.mx-eq-seg span[data-on="true"] {
+  background: var(--tono);
+  box-shadow: 0 0 calc(var(--cc-luz) * 6px) -1px var(--tono);
+  animation: mx-enciende 0.4s ease backwards;
+  animation-delay: calc(var(--i) * 40ms + var(--c) * 70ms + 250ms);
+}
+.mx-eq-seg span[data-on="true"]:nth-child(n + 7) {
+  background: color-mix(in srgb, var(--tono) 55%, #fff);
+}
+@keyframes mx-enciende {
+  from {
+    opacity: 0.15;
+  }
+}
+.mx-eq-et {
+  max-width: 100%;
+  overflow: hidden;
+  font-size: 10px;
+  line-height: 1.2;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--cc-suave);
+}
+
+/* Distribución proporcional */
+.mx-dist {
+  display: flex;
+  gap: 3px;
+  height: 12px;
+  overflow: hidden;
+  border-radius: 99px;
+}
+.mx-dist span {
+  flex: var(--g) 1 0;
+  min-width: 6px;
+  border-radius: 99px;
+  background: var(--tono);
+  transform-origin: left;
+  animation: mx-crece 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  animation-delay: calc(var(--i) * 90ms + 250ms);
+}
+.mx-dist span[data-p="1"] {
+  background: color-mix(in srgb, var(--tono) 55%, #fff);
+}
+.mx-dist span[data-p="2"] {
+  background: color-mix(in srgb, var(--tono) 30%, #5b6490);
+}
+.mx-dist[data-vacio="true"] span {
+  background: rgb(255 255 255 / 0.1);
+}
+@keyframes mx-crece {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+/* Señal de 5 barras */
+.mx-vis-fila {
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: 12px;
+}
+.mx-senal {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 36px;
+}
+.mx-senal i {
+  width: 8px;
+  height: calc(24% + var(--k) * 19%);
+  border-radius: 3px;
+  background: rgb(255 255 255 / 0.1);
+  transition: background-color 0.3s ease;
+}
+.mx-senal i[data-on="true"] {
+  background: var(--tono);
+  box-shadow: 0 0 calc(var(--cc-luz) * 7px) -1px var(--tono);
+}
+
+/* Medidor horizontal segmentado */
+.mx-seg {
+  display: grid;
+  grid-template-columns: repeat(20, minmax(0, 1fr));
+  gap: 2px;
+  height: 12px;
+}
+.mx-seg span {
+  border-radius: 2px;
+  background: rgb(255 255 255 / 0.08);
+}
+.mx-seg span[data-on="true"] {
+  background: var(--tono);
+  box-shadow: 0 0 calc(var(--cc-luz) * 6px) -1px var(--tono);
+  animation: mx-enciende 0.4s ease backwards;
+  animation-delay: calc(var(--i) * 25ms + 250ms);
+}
+
+/* Rótulos de áreas (módulos sin cifras propias) */
+.mx-areas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+}
+.mx-areas li {
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-size: 11px;
+  color: #e7eaf6;
+  border: 1px solid color-mix(in srgb, var(--tono) 32%, transparent);
+  background: color-mix(in srgb, var(--tono) 10%, transparent);
+}
+
+/* Tabla compacta de datos */
+.mx-filas {
+  display: grid;
+  margin: 0;
+}
+.mx-filas > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 5px 2px;
+  border-bottom: 1px solid rgb(255 255 255 / 0.06);
+  font-size: 12px;
+}
+.mx-filas > div:last-child {
+  border-bottom: 0;
+}
+.mx-filas dt {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  color: var(--cc-suave);
+}
+.mx-filas dd {
+  min-width: 0;
+  overflow: hidden;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+  color: #f1f3fb;
+}
+.mx-filas > div[data-marca] dt::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 3px;
+  background: var(--tono);
+}
+.mx-filas > div[data-marca="1"] dt::before {
+  background: color-mix(in srgb, var(--tono) 55%, #fff);
+}
+.mx-filas > div[data-marca="2"] dt::before {
+  background: color-mix(in srgb, var(--tono) 30%, #5b6490);
+}
+.mx-filas .mx-sube {
+  color: #39ff88;
+}
+.mx-filas .mx-baja {
+  color: #ff6b7a;
+}
+
+/* ---------- Pie: interruptor estilo Apple ---------- */
+.mx-pie {
+  padding-top: 12px;
+  border-top: 1px solid rgb(255 255 255 / 0.07);
+}
+.mx-sw {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 2px;
+  border-radius: 99px;
+  background: none;
+  border: 0;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.mx-sw:focus-visible {
+  outline: 2px solid var(--tono);
+  outline-offset: 3px;
+}
+.mx-sw-pista {
+  position: relative;
+  flex-shrink: 0;
+  width: 46px;
+  height: 28px;
+  border-radius: 99px;
+  border: 1px solid rgb(255 255 255 / 0.14);
+  background: rgb(118 124 160 / 0.22);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  box-shadow:
+    inset 0 2px 5px rgb(0 0 0 / 0.55),
+    inset 0 -1px 0 rgb(255 255 255 / 0.05);
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.35s ease;
+}
+.mx-sw-perilla {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #ffffff, #dfe3f2);
+  box-shadow:
+    0 2px 5px rgb(0 0 0 / 0.5),
+    0 0 0 0.5px rgb(0 0 0 / 0.15);
+  transition:
+    transform 0.38s cubic-bezier(0.3, 1.35, 0.5, 1),
+    width 0.2s ease;
+}
+/* La perilla se estira al pulsar, como en iOS */
+.mx-sw:active .mx-sw-perilla {
+  width: 27px;
+}
+.mx-sw[data-on="true"] .mx-sw-pista {
+  border-color: color-mix(in srgb, var(--tono) 70%, #fff);
+  background: color-mix(in srgb, var(--tono) 80%, #0b1020);
+  box-shadow:
+    inset 0 1px 3px rgb(0 0 0 / 0.3),
+    0 0 calc(var(--cc-luz) * 16px) -2px var(--tono);
+}
+.mx-sw[data-on="true"] .mx-sw-perilla {
+  transform: translateX(18px);
+}
+.mx-sw[data-on="true"]:active .mx-sw-perilla {
+  transform: translateX(13px);
+}
+.mx-sw-texto {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8b93b8;
+  transition: color 0.3s ease;
+}
+.mx-sw[data-on="true"] .mx-sw-texto {
+  color: color-mix(in srgb, var(--tono) 65%, #fff);
+}
+.mx-sw[data-atencion="true"] .mx-sw-texto {
+  color: #ffb020;
+}
+@media (hover: hover) {
+  .mx-sw:not([data-on="true"]):hover .mx-sw-pista {
+    border-color: color-mix(in srgb, var(--tono) 55%, transparent);
+  }
+}
+
+/* ---------- Movimiento reducido y modo sin animaciones ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .mx-canal,
+  .mx-canal::after,
+  .mx-barras i,
+  .mx-onda i,
+  .mx-curva,
+  .mx-eq-seg span,
+  .mx-seg span,
+  .mx-dist span,
+  .mx-sw-pista,
+  .mx-sw-perilla {
+    animation: none !important;
+    transition: none !important;
+  }
+  .mx-canal:hover {
+    transform: none;
+  }
+}
+.cc-sin-animaciones .mx-canal::after {
+  transition: none;
+}
+
+@media print {
+  .dj-mezcladora {
+    display: none;
+  }
+}
