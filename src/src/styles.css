@@ -175,8 +175,7 @@
 }
 .glass {
   background:
-    linear-gradient(115deg, transparent 42%, var(--lg-brillo) 50%, transparent 58%) 160% 0 / 260%
-      100% no-repeat,
+    linear-gradient(115deg, transparent 42%, var(--lg-brillo) 50%, transparent 58%) 160% 0 / 260% 100% no-repeat,
     radial-gradient(120% 90% at 0% 0%, rgb(255 255 255 / 0.16), transparent 55%),
     linear-gradient(145deg, var(--lg-relleno-a), var(--lg-relleno-b) 60%, rgb(120 135 160 / 0.08));
   border: 1px solid var(--lg-borde);
@@ -190,29 +189,14 @@
     inset 0 0 30px rgb(255 255 255 / 0.05),
     0 18px 50px rgb(0 0 0 / 0.4),
     0 2px 6px rgb(0 0 0 / 0.25);
-  transition:
-    background-position 0.9s ease,
-    translate 0.35s ease,
-    box-shadow 0.35s ease,
-    background-color 0.3s ease;
+  transition: background-position 0.9s ease, translate 0.35s ease, box-shadow 0.35s ease, background-color 0.3s ease;
 }
-.glass:hover {
-  background-position:
-    -60% 0,
-    0 0,
-    0 0;
-}
+.glass:hover { background-position: -60% 0, 0 0, 0 0; }
 @media (hover: hover) {
-  article.glass:hover,
-  li.glass:hover,
-  figure.glass:hover {
-    translate: 0 -3px;
-  }
+  article.glass:hover, li.glass:hover, figure.glass:hover { translate: 0 -3px; }
 }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .glass {
-    background-color: rgb(30 33 40 / 0.85);
-  }
+  .glass { background-color: rgb(30 33 40 / 0.85); }
 }
 /* panel interior hundido */
 .cristal-sub {
@@ -220,70 +204,30 @@
   border: 1px solid rgb(255 255 255 / 0.16);
   backdrop-filter: blur(14px) saturate(150%);
   -webkit-backdrop-filter: blur(14px) saturate(150%);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.25),
-    inset 0 -8px 18px rgb(0 0 0 / 0.12),
-    0 6px 18px rgb(0 0 0 / 0.2);
-  transition:
-    translate 0.3s ease,
-    background-color 0.3s ease,
-    border-color 0.3s ease;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.25), inset 0 -8px 18px rgb(0 0 0 / 0.12), 0 6px 18px rgb(0 0 0 / 0.2);
+  transition: translate 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
 }
-@media (hover: hover) {
-  button.cristal-sub:hover {
-    translate: 0 -3px;
-    border-color: rgb(255 255 255 / 0.4);
-  }
-}
+@media (hover: hover) { button.cristal-sub:hover { translate: 0 -3px; border-color: rgb(255 255 255 / 0.4); } }
 /* campos de formulario: cristal hundido */
 .campo-cristal {
   background: linear-gradient(180deg, rgb(0 0 0 / 0.22), rgb(255 255 255 / 0.05));
   border: 1px solid rgb(255 255 255 / 0.2);
-  box-shadow:
-    inset 0 2px 6px rgb(0 0 0 / 0.35),
-    0 1px 0 rgb(255 255 255 / 0.12);
+  box-shadow: inset 0 2px 6px rgb(0 0 0 / 0.35), 0 1px 0 rgb(255 255 255 / 0.12);
 }
-.campo-cristal:focus {
-  box-shadow:
-    inset 0 2px 6px rgb(0 0 0 / 0.35),
-    0 0 0 3px rgb(255 255 255 / 0.15);
-}
+.campo-cristal:focus { box-shadow: inset 0 2px 6px rgb(0 0 0 / 0.35), 0 0 0 3px rgb(255 255 255 / 0.15); }
 /* boton principal de cristal claro */
 .boton-cristal-claro {
   background: linear-gradient(180deg, rgb(255 255 255 / 0.98), rgb(214 220 230 / 0.92));
   border: 1px solid rgb(255 255 255 / 0.9);
-  box-shadow:
-    inset 0 1px 0 #fff,
-    inset 0 -3px 8px rgb(120 130 150 / 0.3),
-    0 8px 24px rgb(0 0 0 / 0.35);
+  box-shadow: inset 0 1px 0 #fff, inset 0 -3px 8px rgb(120 130 150 / 0.3), 0 8px 24px rgb(0 0 0 / 0.35);
 }
-.boton-cristal-claro:hover {
-  box-shadow:
-    inset 0 1px 0 #fff,
-    inset 0 -3px 8px rgb(120 130 150 / 0.3),
-    0 12px 30px rgb(255 255 255 / 0.15);
-}
+.boton-cristal-claro:hover { box-shadow: inset 0 1px 0 #fff, inset 0 -3px 8px rgb(120 130 150 / 0.3), 0 12px 30px rgb(255 255 255 / 0.15); }
 @media (prefers-reduced-motion: reduce) {
-  .glass,
-  .cristal-sub {
-    transition: none !important;
-  }
-  .glass:hover {
-    background-position:
-      160% 0,
-      0 0,
-      0 0;
-  }
-  article.glass:hover,
-  li.glass:hover,
-  figure.glass:hover,
-  button.cristal-sub:hover {
-    translate: none;
-  }
+  .glass, .cristal-sub { transition: none !important; }
+  .glass:hover { background-position: 160% 0, 0 0, 0 0; }
+  article.glass:hover, li.glass:hover, figure.glass:hover, button.cristal-sub:hover { translate: none; }
 }
-.font-display {
-  font-family: var(--font-display);
-}
+.font-display { font-family: var(--font-display); }
 /* Redes: vidrio esmerilado tintado con el color oficial (--marca) y textura desgastada */
 .social-cristal {
   position: relative;
@@ -298,23 +242,12 @@
   color: #fff;
   border-radius: 16px 11px 18px 9px / 11px 17px 9px 16px;
   border: 1px solid color-mix(in srgb, var(--marca, #fff) 60%, transparent);
-  background: linear-gradient(
-    145deg,
-    color-mix(in srgb, var(--marca, #fff) 75%, transparent),
-    color-mix(in srgb, var(--marca, #fff) 30%, rgb(10 10 12 / 0.6))
-  );
+  background: linear-gradient(145deg, color-mix(in srgb, var(--marca, #fff) 75%, transparent), color-mix(in srgb, var(--marca, #fff) 30%, rgb(10 10 12 / 0.6)));
   backdrop-filter: blur(20px) saturate(170%);
   -webkit-backdrop-filter: blur(20px) saturate(170%);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.35),
-    inset 0 -10px 20px rgb(0 0 0 / 0.18),
-    0 6px 16px rgb(0 0 0 / 0.3);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.35), inset 0 -10px 20px rgb(0 0 0 / 0.18), 0 6px 16px rgb(0 0 0 / 0.3);
 }
-.social-cristal-compacto {
-  width: 28px;
-  height: 28px;
-  border-radius: 9px;
-}
+.social-cristal-compacto { width: 28px; height: 28px; border-radius: 9px; }
 .banner-social {
   position: relative;
   isolation: isolate;
@@ -326,21 +259,11 @@
   border-radius: 22px 14px 24px 12px / 14px 22px 12px 24px;
   clip-path: polygon(0 3%, 2% 0, 97% 1%, 100% 5%, 99% 96%, 96% 100%, 3% 99%, 0 95%);
   border: 1px solid color-mix(in srgb, var(--marca, #fff) 50%, transparent);
-  background: linear-gradient(
-    135deg,
-    color-mix(in srgb, var(--marca, #fff) 55%, transparent),
-    color-mix(in srgb, var(--marca, #fff) 14%, rgb(10 10 12 / 0.55))
-  );
+  background: linear-gradient(135deg, color-mix(in srgb, var(--marca, #fff) 55%, transparent), color-mix(in srgb, var(--marca, #fff) 14%, rgb(10 10 12 / 0.55)));
   backdrop-filter: blur(20px) saturate(160%);
   -webkit-backdrop-filter: blur(20px) saturate(160%);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.3),
-    inset 0 -12px 24px rgb(0 0 0 / 0.2),
-    0 12px 30px rgb(0 0 0 / 0.35);
-  transition:
-    translate 0.3s ease,
-    border-color 0.3s ease,
-    background-color 0.3s ease;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.3), inset 0 -12px 24px rgb(0 0 0 / 0.2), 0 12px 30px rgb(0 0 0 / 0.35);
+  transition: translate 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
 }
 /* grano y desgaste */
 .banner-social::before,
@@ -362,90 +285,33 @@
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  background: linear-gradient(
-    115deg,
-    transparent 25%,
-    rgb(255 255 255 / 0.22) 45%,
-    transparent 60%
-  );
+  background: linear-gradient(115deg, transparent 25%, rgb(255 255 255 / 0.22) 45%, transparent 60%);
 }
 .banner-social > *,
-.social-cristal > * {
-  position: relative;
-  z-index: 1;
-}
+.social-cristal > * { position: relative; z-index: 1; }
 .banner-social:hover {
   translate: 0 -4px;
   border-color: color-mix(in srgb, var(--marca, #fff) 85%, #fff);
 }
 .banner-social:focus-visible {
   outline: none;
-  box-shadow:
-    inset 0 0 0 2px #fff,
-    0 12px 30px rgb(0 0 0 / 0.35);
+  box-shadow: inset 0 0 0 2px #fff, 0 12px 30px rgb(0 0 0 / 0.35);
 }
 @media (prefers-reduced-motion: reduce) {
-  .banner-social,
-  .banner-social:hover {
-    transition: none !important;
-    translate: none;
-  }
+  .banner-social, .banner-social:hover { transition: none !important; translate: none; }
 }
-@keyframes jp-onda {
-  0%,
-  100% {
-    transform: scaleY(0.45);
-  }
-  50% {
-    transform: scaleY(1);
-  }
-}
-.onda-barra {
-  transform-origin: bottom;
-  animation: jp-onda 1.6s ease-in-out infinite;
-}
-@keyframes jp-flecha {
-  0%,
-  100% {
-    transform: translateY(0);
-    opacity: 0.5;
-  }
-  50% {
-    transform: translateY(6px);
-    opacity: 1;
-  }
-}
-.scroll-flecha {
-  animation: jp-flecha 1.8s ease-in-out infinite;
-}
-@keyframes jp-logo {
-  from {
-    opacity: 0;
-    letter-spacing: 0.08em;
-    filter: blur(8px);
-  }
-  to {
-    opacity: 1;
-    filter: blur(0);
-  }
-}
-.logo-anim {
-  animation: jp-logo 1.2s ease-out both;
-}
+@keyframes jp-onda { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(1); } }
+.onda-barra { transform-origin: bottom; animation: jp-onda 1.6s ease-in-out infinite; }
+@keyframes jp-flecha { 0%, 100% { transform: translateY(0); opacity: 0.5; } 50% { transform: translateY(6px); opacity: 1; } }
+.scroll-flecha { animation: jp-flecha 1.8s ease-in-out infinite; }
+@keyframes jp-logo { from { opacity: 0; letter-spacing: 0.08em; filter: blur(8px); } to { opacity: 1; filter: blur(0); } }
+.logo-anim { animation: jp-logo 1.2s ease-out both; }
 @media (prefers-reduced-motion: reduce) {
-  .onda-barra,
-  .scroll-flecha,
-  .logo-anim {
-    animation: none !important;
-  }
-  html {
-    scroll-behavior: auto !important;
-  }
+  .onda-barra, .scroll-flecha, .logo-anim { animation: none !important; }
+  html { scroll-behavior: auto !important; }
 }
 /* Tarjetas de redes con imagen de fondo y capa oscura */
-.banner-con-foto {
-  min-height: 11rem;
-}
+.banner-con-foto { min-height: 11rem; }
 .banner-social > .banner-imagen {
   position: absolute;
   inset: 0;
@@ -462,9 +328,7 @@
   backdrop-filter: blur(2px) saturate(150%);
   -webkit-backdrop-filter: blur(2px) saturate(150%);
 }
-.banner-social > div {
-  text-shadow: 0 1px 8px rgb(0 0 0 / 0.85);
-}
+.banner-social > div { text-shadow: 0 1px 8px rgb(0 0 0 / 0.85); }
 
 /* Logo de portada: vidrio esmerilado con borde dorado y sombra calida */
 .logo-cristal {
@@ -475,19 +339,10 @@
   padding: clamp(10px, 2.5vw, 22px);
   border-radius: 28px;
   border: 1px solid rgb(189 167 122 / 0.55);
-  background: linear-gradient(
-    145deg,
-    rgb(255 255 255 / 0.12),
-    rgb(189 167 122 / 0.06) 55%,
-    rgb(0 0 0 / 0.35)
-  );
+  background: linear-gradient(145deg, rgb(255 255 255 / 0.12), rgb(189 167 122 / 0.06) 55%, rgb(0 0 0 / 0.35));
   backdrop-filter: blur(16px) saturate(140%);
   -webkit-backdrop-filter: blur(16px) saturate(140%);
-  box-shadow:
-    inset 0 1px 0 rgb(255 240 200 / 0.35),
-    inset 0 0 0 1px rgb(189 167 122 / 0.15),
-    0 14px 40px rgb(189 167 122 / 0.18),
-    0 10px 30px rgb(0 0 0 / 0.45);
+  box-shadow: inset 0 1px 0 rgb(255 240 200 / 0.35), inset 0 0 0 1px rgb(189 167 122 / 0.15), 0 14px 40px rgb(189 167 122 / 0.18), 0 10px 30px rgb(0 0 0 / 0.45);
 }
 .logo-cristal::before {
   content: "";
@@ -495,12 +350,7 @@
   inset: 0;
   border-radius: inherit;
   pointer-events: none;
-  background: linear-gradient(
-    115deg,
-    transparent 30%,
-    rgb(255 230 170 / 0.18) 48%,
-    transparent 62%
-  );
+  background: linear-gradient(115deg, transparent 30%, rgb(255 230 170 / 0.18) 48%, transparent 62%);
 }
 /* /JP WISLEYS */
 
@@ -510,19 +360,11 @@
   isolation: isolate;
   border-radius: 0.9rem;
   padding: 0.35em 0.8em;
-  background: linear-gradient(
-    145deg,
-    rgb(255 255 255 / 0.14),
-    rgb(255 255 255 / 0.04) 55%,
-    rgb(0 0 0 / 0.3)
-  );
+  background: linear-gradient(145deg, rgb(255 255 255 / 0.14), rgb(255 255 255 / 0.04) 55%, rgb(0 0 0 / 0.3));
   border: 1px solid rgb(189 167 122 / 0.45);
   backdrop-filter: blur(16px) saturate(160%);
   -webkit-backdrop-filter: blur(16px) saturate(160%);
-  box-shadow:
-    inset 0 1px 0 rgb(255 240 200 / 0.3),
-    inset 0 0 18px rgb(255 255 255 / 0.06),
-    0 8px 22px rgb(0 0 0 / 0.4);
+  box-shadow: inset 0 1px 0 rgb(255 240 200 / 0.3), inset 0 0 18px rgb(255 255 255 / 0.06), 0 8px 22px rgb(0 0 0 / 0.4);
 }
 .titulo-cabecera-cristal::before {
   content: "";
@@ -531,12 +373,7 @@
   z-index: -1;
   border-radius: inherit;
   pointer-events: none;
-  background: linear-gradient(
-    115deg,
-    transparent 30%,
-    rgb(255 230 170 / 0.16) 48%,
-    transparent 62%
-  );
+  background: linear-gradient(115deg, transparent 30%, rgb(255 230 170 / 0.16) 48%, transparent 62%);
 }
 
 /* Titulo de portada en vidrio liquido con luz en los bordes */
@@ -549,18 +386,10 @@
   overflow: hidden;
   border-radius: 1.5rem;
   padding: 0.5em 0.9em;
-  background: linear-gradient(
-    145deg,
-    rgb(255 255 255 / 0.14),
-    rgb(255 255 255 / 0.04) 55%,
-    rgb(0 0 0 / 0.25)
-  );
+  background: linear-gradient(145deg, rgb(255 255 255 / 0.14), rgb(255 255 255 / 0.04) 55%, rgb(0 0 0 / 0.25));
   backdrop-filter: blur(18px) saturate(160%);
   -webkit-backdrop-filter: blur(18px) saturate(160%);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.35),
-    inset 0 0 24px rgb(255 255 255 / 0.08),
-    0 18px 50px rgb(0 0 0 / 0.45);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.35), inset 0 0 24px rgb(255 255 255 / 0.08), 0 18px 50px rgb(0 0 0 / 0.45);
   text-shadow: 0 2px 24px rgb(0 0 0 / 0.5);
   overflow-wrap: anywhere;
 }
@@ -572,17 +401,8 @@
   border-radius: inherit;
   padding: 1.5px;
   pointer-events: none;
-  background: linear-gradient(
-    115deg,
-    rgb(255 255 255 / 0.95),
-    rgb(255 255 255 / 0.15) 30%,
-    transparent 50%,
-    rgb(189 167 122 / 0.7) 80%,
-    rgb(255 255 255 / 0.9)
-  );
-  -webkit-mask:
-    linear-gradient(#000 0 0) content-box,
-    linear-gradient(#000 0 0);
+  background: linear-gradient(115deg, rgb(255 255 255 / 0.95), rgb(255 255 255 / 0.15) 30%, transparent 50%, rgb(189 167 122 / 0.7) 80%, rgb(255 255 255 / 0.9));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
 }
@@ -592,12 +412,7 @@
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background: linear-gradient(
-    115deg,
-    transparent 30%,
-    rgb(255 240 200 / 0.18) 48%,
-    transparent 62%
-  );
+  background: linear-gradient(115deg, transparent 30%, rgb(255 240 200 / 0.18) 48%, transparent 62%);
 }
 
 /* Punto verde de "Online" con pulso suave */
@@ -610,20 +425,11 @@
   animation: jp-pulso 1.8s ease-out infinite;
 }
 @keyframes jp-pulso {
-  0% {
-    transform: scale(1);
-    opacity: 0.75;
-  }
-  100% {
-    transform: scale(2.6);
-    opacity: 0;
-  }
+  0% { transform: scale(1); opacity: 0.75; }
+  100% { transform: scale(2.6); opacity: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .punto-online-pulso {
-    animation: none;
-    opacity: 0;
-  }
+  .punto-online-pulso { animation: none; opacity: 0; }
 }
 
 /* Foto de biografia en marco circular: vidrio esmerilado con borde dorado */
@@ -638,19 +444,10 @@
   padding: clamp(8px, 2vw, 14px);
   border-radius: 9999px;
   border: 1px solid rgb(189 167 122 / 0.55);
-  background: linear-gradient(
-    145deg,
-    rgb(255 255 255 / 0.12),
-    rgb(189 167 122 / 0.06) 55%,
-    rgb(0 0 0 / 0.35)
-  );
+  background: linear-gradient(145deg, rgb(255 255 255 / 0.12), rgb(189 167 122 / 0.06) 55%, rgb(0 0 0 / 0.35));
   backdrop-filter: blur(16px) saturate(140%);
   -webkit-backdrop-filter: blur(16px) saturate(140%);
-  box-shadow:
-    inset 0 1px 0 rgb(255 240 200 / 0.35),
-    inset 0 0 0 1px rgb(189 167 122 / 0.15),
-    0 14px 40px rgb(189 167 122 / 0.18),
-    0 10px 30px rgb(0 0 0 / 0.45);
+  box-shadow: inset 0 1px 0 rgb(255 240 200 / 0.35), inset 0 0 0 1px rgb(189 167 122 / 0.15), 0 14px 40px rgb(189 167 122 / 0.18), 0 10px 30px rgb(0 0 0 / 0.45);
 }
 .foto-circulo::after {
   content: "";
@@ -674,17 +471,8 @@
   overflow: hidden;
   min-width: 0;
   border-radius: 0.9rem;
-  background: linear-gradient(
-    135deg,
-    var(--billete-verde-claro),
-    var(--billete-verde) 50%,
-    var(--billete-borde)
-  );
-  box-shadow:
-    inset 0 0 0 1px rgb(255 255 255 / 0.3),
-    inset 0 0 0 4px var(--billete-borde),
-    inset 0 0 0 5px rgb(255 255 255 / 0.18),
-    0 12px 28px rgb(0 0 0 / 0.4);
+  background: linear-gradient(135deg, var(--billete-verde-claro), var(--billete-verde) 50%, var(--billete-borde));
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.3), inset 0 0 0 4px var(--billete-borde), inset 0 0 0 5px rgb(255 255 255 / 0.18), 0 12px 28px rgb(0 0 0 / 0.4);
 }
 .billete::before {
   content: "";
@@ -699,909 +487,258 @@
 
 /* GoIDE: sin zoom en celular al escribir (v2) */
 @media (hover: none) and (pointer: coarse) {
-  input,
-  select,
-  textarea {
-    font-size: max(16px, 1em) !important;
-  }
+  input, select, textarea { font-size: max(16px, 1em) !important; }
 }
 /* sin deslizar de lado: nada mas ancho que la pantalla (clip no rompe position: sticky) */
-html,
-body {
-  max-width: 100%;
-}
-@supports (overflow-x: clip) {
-  html,
-  body {
-    overflow-x: clip;
-  }
-}
-@supports not (overflow-x: clip) {
-  body {
-    overflow-x: hidden;
-  }
-}
+html, body { max-width: 100%; }
+@supports (overflow-x: clip) { html, body { overflow-x: clip; } }
+@supports not (overflow-x: clip) { body { overflow-x: hidden; } }
 /* /GoIDE zoom */
 
 /* GoIDE: oculta la insignia "Edit with Lovable" (v2) */
-#lovable-badge,
-[id^="lovable-badge"],
-[id*="lovable-badge"],
-[class*="lovable-badge"],
-aside[id*="lovable" i],
-a[href*="utm_source=lovable-badge"],
-a[href*="lovable.dev"][href*="utm_campaign=lovable-badge"] {
-  display: none !important;
-  visibility: hidden !important;
-  opacity: 0 !important;
-  pointer-events: none !important;
-}
+#lovable-badge, [id^="lovable-badge"], [id*="lovable-badge"], [class*="lovable-badge"], aside[id*="lovable" i], a[href*="utm_source=lovable-badge"], a[href*="lovable.dev"][href*="utm_campaign=lovable-badge"] { display:none !important; visibility:hidden !important; opacity:0 !important; pointer-events:none !important }
 /* /GoIDE */
 
 /* ===== JP: luz, movimiento y transiciones ===== */
-:root {
-  --lg-blur: 28px;
-  --jp-luz-rgb: 189 167 122;
-}
-.billete {
-  --jp-luz-rgb: 255 255 255;
-}
+:root { --lg-blur: 28px; --jp-luz-rgb: 189 167 122; }
+.billete { --jp-luz-rgb: 255 255 255; }
 
 /* Luz que sigue el cursor (o el centro de la pantalla al hacer scroll) */
 .jp-luz {
-  position: absolute;
-  inset: 0;
-  z-index: 3;
-  pointer-events: none;
-  border-radius: inherit;
-  opacity: var(--luz, 0);
-  transition: opacity 0.35s ease;
-  mix-blend-mode: screen;
-  background: radial-gradient(
-    260px circle at var(--mx, 50%) var(--my, 50%),
-    rgb(var(--jp-luz-rgb) / 0.22),
-    transparent 70%
-  );
+  position: absolute; inset: 0; z-index: 3; pointer-events: none; border-radius: inherit;
+  opacity: var(--luz, 0); transition: opacity 0.35s ease; mix-blend-mode: screen;
+  background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgb(var(--jp-luz-rgb) / 0.22), transparent 70%);
 }
 .jp-luz::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  padding: 1.5px;
-  background: radial-gradient(
-    220px circle at var(--mx, 50%) var(--my, 50%),
-    rgb(255 232 180 / 0.95),
-    transparent 70%
-  );
-  -webkit-mask:
-    linear-gradient(#000 0 0) content-box,
-    linear-gradient(#000 0 0);
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px;
+  background: radial-gradient(220px circle at var(--mx, 50%) var(--my, 50%), rgb(255 232 180 / 0.95), transparent 70%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
 }
-.banner-social > .jp-luz {
-  position: absolute;
-  z-index: 2;
-}
+.banner-social > .jp-luz { position: absolute; z-index: 2; }
 
 /* Inclinación y rebote de tarjetas */
-article.glass,
-li.glass,
-.billete,
-.banner-social {
-  transition:
-    rotate 0.25s ease-out,
-    translate 0.35s ease,
-    scale 0.3s cubic-bezier(0.3, 1.8, 0.5, 1),
-    background-position 0.9s ease,
-    box-shadow 0.35s ease;
+article.glass, li.glass, .billete, .banner-social {
+  transition: rotate 0.25s ease-out, translate 0.35s ease, scale 0.3s cubic-bezier(0.3, 1.8, 0.5, 1), background-position 0.9s ease, box-shadow 0.35s ease;
 }
-@media (hover: hover) {
-  .billete:hover {
-    translate: 0 -6px;
-  }
-}
-article.glass:active,
-li.glass:active,
-.billete:active,
-.banner-social:active {
-  scale: 0.975;
-}
+@media (hover: hover) { .billete:hover { translate: 0 -6px; } }
+article.glass:active, li.glass:active, .billete:active, .banner-social:active { scale: 0.975; }
 
 /* Luces líquidas y halo del cursor */
-.jp-ambiente {
-  position: fixed;
-  inset: 0;
-  z-index: 1;
-  overflow: hidden;
-  pointer-events: none;
-  mix-blend-mode: screen;
-}
-.jp-mancha,
+.jp-ambiente { position: fixed; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; contain: strict; }
+.jp-mancha, .jp-halo { position: absolute; border-radius: 50%; }
+.jp-mancha { width: 70vmax; height: 70vmax; opacity: 0.1; will-change: transform; animation: jp-flotar 22s ease-in-out infinite alternate; }
+.jp-mancha-oro { background: radial-gradient(closest-side, #bda77a, transparent); top: -25%; left: -25%; }
+.jp-mancha-roja { background: radial-gradient(closest-side, #991b1b, transparent); right: -25%; bottom: -30%; animation-duration: 27s; }
+@keyframes jp-flotar { to { transform: translate(12vw, 10vh) scale(1.2); } }
 .jp-halo {
-  position: absolute;
-  border-radius: 50%;
-}
-.jp-mancha {
-  width: 45vmax;
-  height: 45vmax;
-  opacity: 0.11;
-  filter: blur(100px);
-  animation: jp-flotar 22s ease-in-out infinite alternate;
-}
-.jp-mancha-oro {
-  background: #bda77a;
-  top: -10%;
-  left: -10%;
-}
-.jp-mancha-roja {
-  background: #991b1b;
-  right: -10%;
-  bottom: -15%;
-  animation-duration: 27s;
-}
-@keyframes jp-flotar {
-  to {
-    transform: translate(12vw, 10vh) scale(1.2);
-  }
-}
-.jp-halo {
-  left: -240px;
-  top: -240px;
-  width: 480px;
-  height: 480px;
-  opacity: 0;
-  transition: opacity 0.6s;
+  left: -240px; top: -240px; width: 480px; height: 480px; opacity: 0; transition: opacity 0.6s;
   background: radial-gradient(circle, rgb(189 167 122 / 0.14), transparent 65%);
 }
-.jp-halo.on {
-  opacity: 1;
-}
+.jp-halo.on { opacity: 1; }
 
 /* Fila de géneros: lámina iluminada que se desliza */
-.jp-lista {
-  position: relative;
-}
+.jp-lista { position: relative; }
 .jp-lamina {
-  position: absolute;
-  left: -10px;
-  right: -10px;
-  top: 0;
-  border-radius: 14px;
-  pointer-events: none;
+  position: absolute; left: -10px; right: -10px; top: 0; border-radius: 14px; pointer-events: none;
   background: linear-gradient(100deg, rgb(189 167 122 / 0.45), rgb(153 27 27 / 0.3));
-  box-shadow:
-    inset 0 1px 0 rgb(255 240 200 / 0.5),
-    0 10px 30px rgb(189 167 122 / 0.25);
-  opacity: 0;
-  transition:
-    top 0.25s ease,
-    height 0.25s ease,
-    opacity 0.2s;
+  box-shadow: inset 0 1px 0 rgb(255 240 200 / 0.5), 0 10px 30px rgb(189 167 122 / 0.25);
+  opacity: 0; transition: top 0.25s ease, height 0.25s ease, opacity 0.2s;
 }
 .jp-flotante {
-  position: fixed;
-  top: 50%;
-  z-index: 40;
-  width: min(300px, 24vw);
-  aspect-ratio: 3 / 4;
-  translate: 0 -50%;
-  object-fit: cover;
-  border-radius: 24px;
-  border: 1px solid rgb(189 167 122 / 0.5);
-  box-shadow: 0 30px 70px rgb(0 0 0 / 0.6);
-  pointer-events: none;
+  position: fixed; top: 50%; z-index: 40; width: min(300px, 24vw); aspect-ratio: 3 / 4; translate: 0 -50%;
+  object-fit: cover; border-radius: 24px; border: 1px solid rgb(189 167 122 / 0.5);
+  box-shadow: 0 30px 70px rgb(0 0 0 / 0.6); pointer-events: none;
   animation: jp-asomar 0.3s ease-out;
 }
-@keyframes jp-asomar {
-  from {
-    opacity: 0;
-    scale: 0.92;
-  }
-}
-@media (hover: none), (max-width: 900px) {
-  .jp-flotante,
-  .jp-lamina {
-    display: none;
-  }
-}
+@keyframes jp-asomar { from { opacity: 0; scale: 0.92; } }
+@media (hover: none), (max-width: 900px) { .jp-flotante, .jp-lamina { display: none; } }
 
 /* Marquesina del pie */
-.jp-marquesina {
-  overflow: hidden;
-  white-space: nowrap;
-  margin-top: 1.5rem;
-  border-top: 1px solid rgb(255 255 255 / 0.1);
-  padding-top: 1rem;
-}
-.jp-marquesina > div {
-  display: inline-flex;
-  animation: jp-correr 60s linear infinite;
-}
-.jp-marquesina span {
-  padding-right: 0.5em;
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: clamp(64px, 11vw, 170px);
-  line-height: 1.1;
-  color: #f4f5f7;
-}
-@keyframes jp-correr {
-  to {
-    translate: -50% 0;
-  }
-}
+.jp-marquesina { overflow: hidden; white-space: nowrap; margin-top: 1.5rem; border-top: 1px solid rgb(255 255 255 / 0.1); padding-top: 1rem; }
+.jp-marquesina > div { display: inline-flex; animation: jp-correr 60s linear infinite; }
+.jp-marquesina span { padding-right: 0.5em; font-family: var(--font-display); font-weight: 700; font-size: clamp(64px, 11vw, 170px); line-height: 1.1; color: #f4f5f7; }
+@keyframes jp-correr { to { translate: -50% 0; } }
 
 /* Cambio de página: fundido suave con subida de 20px */
-.jp-pagina {
-  animation: jp-pagina 0.4s ease-out backwards;
-}
-@keyframes jp-pagina {
-  from {
-    opacity: 0;
-    translate: 0 20px;
-  }
-}
+.jp-pagina { animation: jp-pagina 0.4s ease-out backwards; }
+@keyframes jp-pagina { from { opacity: 0; translate: 0 20px; } }
 
 /* Bloques en espera de aparecer al hacer scroll */
-[data-jp-espera] {
-  opacity: 0;
-}
+[data-jp-espera] { opacity: 0; }
 
 /* Botones: crecen al pasar el cursor y rebotan al pulsar */
-:is(button:not(.w-full), .boton-cristal-claro, a[class*="rounded-full"], a.cristal-sub):not(
-  :disabled
-) {
-  transition:
-    scale 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
-    translate 0.3s ease,
-    background-color 0.3s ease,
-    color 0.2s ease,
-    border-color 0.3s ease,
-    box-shadow 0.35s ease,
-    background-position 0.9s ease;
+:is(button:not(.w-full), .boton-cristal-claro, a[class*="rounded-full"], a.cristal-sub):not(:disabled) {
+  transition: scale 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), translate 0.3s ease, background-color 0.3s ease, color 0.2s ease, border-color 0.3s ease, box-shadow 0.35s ease, background-position 0.9s ease;
 }
 @media (hover: hover) {
-  :is(button:not(.w-full), .boton-cristal-claro, a[class*="rounded-full"], a.cristal-sub):not(
-      :disabled
-    ):hover {
-    scale: 1.03;
-  }
+  :is(button:not(.w-full), .boton-cristal-claro, a[class*="rounded-full"], a.cristal-sub):not(:disabled):hover { scale: 1.03; }
 }
-:is(button:not(.w-full), .boton-cristal-claro, a[class*="rounded-full"], a.cristal-sub):not(
-    :disabled
-  ):active {
-  scale: 0.95;
-}
+:is(button:not(.w-full), .boton-cristal-claro, a[class*="rounded-full"], a.cristal-sub):not(:disabled):active { scale: 0.95; }
 
 @media (prefers-reduced-motion: reduce) {
-  .jp-mancha,
-  .jp-marquesina > div,
-  .jp-flotante {
-    animation: none;
-  }
-  .jp-halo {
-    display: none;
-  }
-  .jp-pagina {
-    animation: none;
-  }
-  [data-jp-espera] {
-    opacity: 1;
-  }
-  :is(button, .boton-cristal-claro, a[class*="rounded-full"], a.cristal-sub) {
-    scale: 1 !important;
-  }
-  article.glass,
-  li.glass,
-  .billete,
-  .banner-social {
-    rotate: none !important;
-    scale: 1 !important;
-  }
+  .jp-mancha, .jp-marquesina > div, .jp-flotante { animation: none; }
+  .jp-halo { display: none; }
+  .jp-pagina { animation: none; }
+  [data-jp-espera] { opacity: 1; }
+  :is(button, .boton-cristal-claro, a[class*="rounded-full"], a.cristal-sub) { scale: 1 !important; }
+  article.glass, li.glass, .billete, .banner-social { rotate: none !important; scale: 1 !important; }
 }
 
 /* ===================================================================
    JP · CRISTAL FÍSICO 3D  (luz dinámica, volumen, resortes, menú con rebote)
    Variables que actualiza el motor por elemento: --lx --ly --mx --my --ang --sheen --sx --sy --lift --luz
    =================================================================== */
-:root {
-  --jp-resorte-panel: linear(
-    0,
-    0.0469,
-    0.167,
-    0.3308,
-    0.5123,
-    0.6907,
-    0.851,
-    0.9834,
-    1.0832,
-    1.15,
-    1.1862,
-    1.1964,
-    1.1864,
-    1.1624,
-    1.1299,
-    1.0942,
-    1.0593,
-    1.028,
-    1.0023,
-    0.983,
-    0.9701,
-    0.9633,
-    0.9614,
-    0.9635,
-    0.9684,
-    0.9748,
-    0.9818,
-    0.9886,
-    0.9947,
-    0.9997,
-    1.0035,
-    1.006,
-    1.0073,
-    1.0076,
-    1.0071,
-    1.0062,
-    1.0049,
-    1.0035,
-    1.0022,
-    1.001,
-    1,
-    0.9993,
-    0.9988,
-    0.9986,
-    0.9985,
-    0.9986,
-    0.9988,
-    0.999,
-    0.9993,
-    0.9996,
-    0.9998,
-    1,
-    1.0001,
-    1.0002,
-    1.0003,
-    1.0003,
-    1.0003,
-    1.0002,
-    1.0002,
-    1.0001,
-    1
-  );
-  --jp-resorte-suave: linear(
-    0,
-    0.0284,
-    0.1028,
-    0.2081,
-    0.3311,
-    0.4609,
-    0.5888,
-    0.7083,
-    0.8149,
-    0.906,
-    0.9803,
-    1.0377,
-    1.0794,
-    1.1066,
-    1.1216,
-    1.1263,
-    1.123,
-    1.1139,
-    1.1007,
-    1.0852,
-    1.0689,
-    1.0527,
-    1.0375,
-    1.024,
-    1.0124,
-    1.0029,
-    0.9955,
-    0.9902,
-    0.9867,
-    0.9847,
-    0.984,
-    0.9844,
-    0.9855,
-    0.9872,
-    0.9891,
-    0.9912,
-    0.9933,
-    0.9952,
-    0.9969,
-    0.9984,
-    0.9996,
-    1.0005,
-    1.0012,
-    1.0017,
-    1.0019,
-    1.002,
-    1.002,
-    1.0018,
-    1.0016,
-    1.0014,
-    1.0011,
-    1.0009,
-    1.0006,
-    1.0004,
-    1.0002,
-    1.0001,
-    0.9999,
-    0.9998,
-    0.9998,
-    0.9998,
-    1
-  );
-  --jp-radio-tarjeta: clamp(1.25rem, 2.6vw, 1.9rem);
-}
-* {
-  -webkit-tap-highlight-color: transparent;
-}
-.glass,
-.cristal-sub,
-.banner-social,
-.billete,
-.titulo-cristal,
-.logo-cristal,
-.foto-circulo,
-.jp-luz-tarjeta {
-  --lx: 0.3;
-  --ly: 0.2;
-  --ang: 160deg;
-  --sheen: 30%;
-  --sx: 0px;
-  --sy: 16px;
-  --lift: 0;
-  --luz: 0.6;
-}
-.jp-vivo {
-  will-change: transform;
-}
-.jp-activo {
-  z-index: 6;
-}
-article.glass.jp-activo,
-li.glass.jp-activo,
-.banner-social.jp-activo,
-.billete.jp-activo {
-  z-index: 6;
-}
+:root{--jp-resorte-panel:linear(0,0.0469,0.167,0.3308,0.5123,0.6907,0.851,0.9834,1.0832,1.15,1.1862,1.1964,1.1864,1.1624,1.1299,1.0942,1.0593,1.028,1.0023,0.983,0.9701,0.9633,0.9614,0.9635,0.9684,0.9748,0.9818,0.9886,0.9947,0.9997,1.0035,1.006,1.0073,1.0076,1.0071,1.0062,1.0049,1.0035,1.0022,1.001,1,0.9993,0.9988,0.9986,0.9985,0.9986,0.9988,0.999,0.9993,0.9996,0.9998,1,1.0001,1.0002,1.0003,1.0003,1.0003,1.0002,1.0002,1.0001,1);--jp-resorte-suave:linear(0,0.0284,0.1028,0.2081,0.3311,0.4609,0.5888,0.7083,0.8149,0.906,0.9803,1.0377,1.0794,1.1066,1.1216,1.1263,1.123,1.1139,1.1007,1.0852,1.0689,1.0527,1.0375,1.024,1.0124,1.0029,0.9955,0.9902,0.9867,0.9847,0.984,0.9844,0.9855,0.9872,0.9891,0.9912,0.9933,0.9952,0.9969,0.9984,0.9996,1.0005,1.0012,1.0017,1.0019,1.002,1.002,1.0018,1.0016,1.0014,1.0011,1.0009,1.0006,1.0004,1.0002,1.0001,0.9999,0.9998,0.9998,0.9998,1);--jp-radio-tarjeta:clamp(1.25rem,2.6vw,1.9rem)}
+*{-webkit-tap-highlight-color:transparent}
+.glass,.cristal-sub,.banner-social,.billete,.titulo-cristal,.logo-cristal,.foto-circulo,.jp-luz-tarjeta{--lx:.3;--ly:.2;--ang:160deg;--sheen:30%;--sx:0px;--sy:16px;--lift:0;--luz:.6}
+.jp-vivo{will-change:transform}
+.jp-activo{z-index:6}
+article.glass.jp-activo,li.glass.jp-activo,.banner-social.jp-activo,.billete.jp-activo{z-index:6}
 
 /* ---------- CRISTAL BASE: grosor, bisel que sigue la luz y sombra proyectada ---------- */
-.glass {
-  --lg-blur: 26px;
+.glass{
+  --lg-blur:26px;
   background:
-    radial-gradient(
-      135% 105% at calc(var(--lx) * 100%) calc(var(--ly) * 100%),
-      rgba(255, 255, 255, 0.22),
-      rgba(255, 255, 255, 0.06) 36%,
-      transparent 64%
-    ),
-    linear-gradient(
-      var(--ang),
-      rgba(255, 255, 255, 0.1),
-      rgba(255, 255, 255, 0.015) 44%,
-      rgba(8, 10, 16, 0.34) 100%
-    ),
-    linear-gradient(
-      145deg,
-      rgba(255, 255, 255, 0.09),
-      rgba(214, 224, 240, 0.035) 58%,
-      rgba(120, 135, 160, 0.09)
-    );
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-top-color: rgba(255, 255, 255, 0.42);
-  -webkit-backdrop-filter: blur(var(--lg-blur)) saturate(190%) brightness(1.07);
-  backdrop-filter: blur(var(--lg-blur)) saturate(190%) brightness(1.07);
+    radial-gradient(135% 105% at calc(var(--lx) * 100%) calc(var(--ly) * 100%),rgba(255,255,255,.22),rgba(255,255,255,.06) 36%,transparent 64%),
+    linear-gradient(var(--ang),rgba(255,255,255,.1),rgba(255,255,255,.015) 44%,rgba(8,10,16,.34) 100%),
+    linear-gradient(145deg,rgba(255,255,255,.09),rgba(214,224,240,.035) 58%,rgba(120,135,160,.09));
+  border:1px solid rgba(255,255,255,.2);
+  border-top-color:rgba(255,255,255,.42);
+  -webkit-backdrop-filter:blur(var(--lg-blur)) saturate(190%) brightness(1.07);
+  backdrop-filter:blur(var(--lg-blur)) saturate(190%) brightness(1.07);
   box-shadow:
-    inset calc((0.5 - var(--lx)) * 11px) calc((0.5 - var(--ly)) * 11px) 7px -4px
-      rgba(255, 255, 255, 0.5),
-    inset calc((var(--lx) - 0.5) * 14px) calc((var(--ly) - 0.5) * 14px) 18px -8px
-      rgba(0, 0, 0, 0.45),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.05),
-    inset 0 0 34px rgba(255, 255, 255, 0.05),
-    calc(var(--sx) * (1 + var(--lift) * 0.35)) calc(var(--sy) + var(--lift) * 16px)
-      calc(38px + var(--lift) * 24px) -10px rgba(0, 0, 0, 0.62),
-    0 2px 5px rgba(0, 0, 0, 0.38),
-    var(--jp-glow, 0 0 #0000);
-  transition:
-    translate 0.45s cubic-bezier(0.2, 0.9, 0.3, 1),
-    scale 0.35s cubic-bezier(0.3, 1.8, 0.5, 1),
-    border-color 0.3s,
-    background-color 0.3s;
+    inset calc((.5 - var(--lx)) * 11px) calc((.5 - var(--ly)) * 11px) 7px -4px rgba(255,255,255,.5),
+    inset calc((var(--lx) - .5) * 14px) calc((var(--ly) - .5) * 14px) 18px -8px rgba(0,0,0,.45),
+    inset 0 0 0 1px rgba(255,255,255,.05),
+    inset 0 0 34px rgba(255,255,255,.05),
+    calc(var(--sx) * (1 + var(--lift) * .35)) calc(var(--sy) + var(--lift) * 16px) calc(38px + var(--lift) * 24px) -10px rgba(0,0,0,.62),
+    0 2px 5px rgba(0,0,0,.38),
+    var(--jp-glow,0 0 #0000);
+  transition:translate .45s cubic-bezier(.2,.9,.3,1),scale .35s cubic-bezier(.3,1.8,.5,1),border-color .3s,background-color .3s;
 }
-.glass::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  z-index: 2;
-  background: linear-gradient(
-    115deg,
-    transparent calc(var(--sheen) - 20%),
-    rgba(255, 255, 255, 0.1) var(--sheen),
-    transparent calc(var(--sheen) + 20%)
-  );
-  mix-blend-mode: soft-light;
-}
-.glass.titulo-cristal::after,
-.glass.logo-cristal::after {
-  display: none;
-}
-.glass:where(nav *)::after {
-  display: none;
-}
-@supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
-  .glass {
-    background-color: rgba(30, 33, 40, 0.86);
-  }
-}
+.glass::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:2;
+  background:linear-gradient(115deg,transparent calc(var(--sheen) - 20%),rgba(255,255,255,.1) var(--sheen),transparent calc(var(--sheen) + 20%));
+  mix-blend-mode:soft-light}
+.glass.titulo-cristal::after,.glass.logo-cristal::after{display:none}
+.glass:where(nav *)::after{display:none}
+@supports not ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){.glass{background-color:rgba(30,33,40,.86)}}
+
 
 /* ---------- LUZ ESPECULAR (span .jp-luz que crea el motor) ---------- */
-.jp-luz {
-  z-index: 3;
-  mix-blend-mode: screen;
-  opacity: var(--luz, 0);
-  transition: none;
+.jp-luz{z-index:3;mix-blend-mode:screen;opacity:var(--luz,0);transition:none;
   background:
-    radial-gradient(
-      150px circle at var(--mx, 50%) var(--my, 50%),
-      rgba(255, 255, 255, 0.32),
-      transparent 70%
-    ),
-    radial-gradient(
-      360px circle at var(--mx, 50%) var(--my, 50%),
-      rgb(var(--jp-luz-rgb) / 0.2),
-      transparent 72%
-    );
-}
-.jp-luz:before {
-  background:
-    radial-gradient(
-      240px circle at var(--mx, 50%) var(--my, 50%),
-      #fff,
-      rgba(255, 236, 190, 0.55) 45%,
-      transparent 75%
-    ),
-    linear-gradient(var(--ang), rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0) 42%);
-  padding: 2px;
-}
-.jp-luz:after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  background: radial-gradient(
-    70px circle at var(--mx, 50%) var(--my, 50%),
-    rgba(255, 255, 255, 0.55),
-    transparent 70%
-  );
-  mix-blend-mode: overlay;
-}
+    radial-gradient(150px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.32),transparent 70%),
+    radial-gradient(360px circle at var(--mx,50%) var(--my,50%),rgb(var(--jp-luz-rgb) / .2),transparent 72%)}
+.jp-luz:before{background:
+    radial-gradient(240px circle at var(--mx,50%) var(--my,50%),#fff,rgba(255,236,190,.55) 45%,transparent 75%),
+    linear-gradient(var(--ang),rgba(255,255,255,.75),rgba(255,255,255,0) 42%);
+  padding:2px}
+.jp-luz:after{content:"";position:absolute;inset:0;border-radius:inherit;
+  background:radial-gradient(70px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.55),transparent 70%);mix-blend-mode:overlay}
 
 /* ---------- TARJETAS (canciones, precios, etc.) ---------- */
-article.glass,
-li.glass {
-  border-radius: var(--jp-radio-tarjeta);
-  padding: clamp(1rem, 2.8vw, 1.6rem);
-}
-article.glass h3 {
-  font-size: clamp(1.12rem, 1.2vw + 0.85rem, 1.5rem);
-  line-height: 1.15;
-  letter-spacing: -0.005em;
-}
-article.glass > .bg-cover {
-  transform: translate(calc((0.5 - var(--lx)) * 14px), calc((0.5 - var(--ly)) * 14px)) scale(1.12);
-  transition: none;
-}
-article.glass > .bg-cover,
-article.glass > .absolute {
-  border-radius: inherit;
-}
-.glass.rounded-full {
-  border-radius: 9999px;
-}
+article.glass,li.glass{border-radius:var(--jp-radio-tarjeta);padding:clamp(1rem,2.8vw,1.6rem)}
+article.glass h3{font-size:clamp(1.12rem,1.2vw + .85rem,1.5rem);line-height:1.15;letter-spacing:-.005em}
+article.glass>.bg-cover{transform:translate(calc((.5 - var(--lx)) * 14px),calc((.5 - var(--ly)) * 14px)) scale(1.12);transition:none}
+article.glass>.bg-cover,article.glass>.absolute{border-radius:inherit}
+.glass.rounded-full{border-radius:9999px}
 
 /* ---------- BANNERS SOCIALES ---------- */
-.banner-social {
-  clip-path: none;
-  border-radius: var(--jp-radio-tarjeta);
-  border-top-color: rgba(255, 255, 255, 0.5);
+.banner-social{
+  clip-path:none;border-radius:var(--jp-radio-tarjeta);
+  border-top-color:rgba(255,255,255,.5);
   box-shadow:
-    inset calc((0.5 - var(--lx)) * 10px) calc((0.5 - var(--ly)) * 10px) 7px -4px
-      rgba(255, 255, 255, 0.55),
-    inset calc((var(--lx) - 0.5) * 16px) calc((var(--ly) - 0.5) * 16px) 22px -8px rgba(0, 0, 0, 0.5),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.06),
-    calc(var(--sx) * (1 + var(--lift) * 0.35)) calc(var(--sy) + var(--lift) * 16px)
-      calc(34px + var(--lift) * 22px) -10px rgba(0, 0, 0, 0.66),
-    0 2px 5px rgba(0, 0, 0, 0.4);
-  -webkit-backdrop-filter: blur(22px) saturate(180%);
-  backdrop-filter: blur(22px) saturate(180%);
-  transition:
-    translate 0.45s cubic-bezier(0.2, 0.9, 0.3, 1),
-    scale 0.35s cubic-bezier(0.3, 1.8, 0.5, 1),
-    border-color 0.3s;
-}
-.banner-social:after,
-.social-cristal:after {
-  background: linear-gradient(
-    115deg,
-    #0000 calc(var(--sheen) - 22%),
-    rgba(255, 255, 255, 0.24) var(--sheen),
-    #0000 calc(var(--sheen) + 22%)
-  );
-}
-.banner-social:hover {
-  translate: 0 -4px;
-}
-.banner-social {
-  padding: clamp(1rem, 2.4vw, 1.35rem) !important;
-}
-.banner-con-foto {
-  min-height: clamp(12.5rem, 30vw, 16.5rem);
-}
-.banner-social > .banner-imagen {
-  transform: translate(calc((0.5 - var(--lx)) * 16px), calc((0.5 - var(--ly)) * 16px)) scale(1.14);
-}
-.banner-social p.text-sm {
-  font-size: clamp(0.9rem, 0.5vw + 0.8rem, 1.05rem);
-}
-.banner-social p.text-xs {
-  font-size: clamp(0.78rem, 0.3vw + 0.72rem, 0.9rem);
-}
-.social-cristal {
-  width: 52px;
-  height: 52px;
-  border-radius: 17px;
-  box-shadow:
-    inset 0 1.5px rgba(255, 255, 255, 0.6),
-    inset 0 -10px 18px rgba(0, 0, 0, 0.3),
-    0 8px 18px rgba(0, 0, 0, 0.45);
-}
-.social-cristal-compacto {
-  width: 30px;
-  height: 30px;
-  border-radius: 10px;
-}
-.grid:has(> .banner-social) {
-  gap: clamp(0.9rem, 2.2vw, 1.4rem);
-}
-.grid:has(> article.glass) {
-  gap: clamp(0.9rem, 2.2vw, 1.4rem);
-}
+    inset calc((.5 - var(--lx)) * 10px) calc((.5 - var(--ly)) * 10px) 7px -4px rgba(255,255,255,.55),
+    inset calc((var(--lx) - .5) * 16px) calc((var(--ly) - .5) * 16px) 22px -8px rgba(0,0,0,.5),
+    inset 0 0 0 1px rgba(255,255,255,.06),
+    calc(var(--sx) * (1 + var(--lift) * .35)) calc(var(--sy) + var(--lift) * 16px) calc(34px + var(--lift) * 22px) -10px rgba(0,0,0,.66),
+    0 2px 5px rgba(0,0,0,.4);
+  -webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);
+  transition:translate .45s cubic-bezier(.2,.9,.3,1),scale .35s cubic-bezier(.3,1.8,.5,1),border-color .3s}
+.banner-social:after,.social-cristal:after{background:linear-gradient(115deg,#0000 calc(var(--sheen) - 22%),rgba(255,255,255,.24) var(--sheen),#0000 calc(var(--sheen) + 22%))}
+.banner-social:hover{translate:0 -4px}
+.banner-social{padding:clamp(1rem,2.4vw,1.35rem)!important}
+.banner-con-foto{min-height:clamp(12.5rem,30vw,16.5rem)}
+.banner-social>.banner-imagen{transform:translate(calc((.5 - var(--lx)) * 16px),calc((.5 - var(--ly)) * 16px)) scale(1.14)}
+.banner-social p.text-sm{font-size:clamp(.9rem,.5vw + .8rem,1.05rem)}
+.banner-social p.text-xs{font-size:clamp(.78rem,.3vw + .72rem,.9rem)}
+.social-cristal{width:52px;height:52px;border-radius:17px;
+  box-shadow:inset 0 1.5px rgba(255,255,255,.6),inset 0 -10px 18px rgba(0,0,0,.3),0 8px 18px rgba(0,0,0,.45)}
+.social-cristal-compacto{width:30px;height:30px;border-radius:10px}
+.grid:has(>.banner-social){gap:clamp(.9rem,2.2vw,1.4rem)}
+.grid:has(>article.glass){gap:clamp(.9rem,2.2vw,1.4rem)}
 
 /* ---------- TÍTULOS Y CUADROS DE TEXTO ---------- */
-section.relative {
-  padding-block: clamp(1.75rem, 5vw, 3.6rem);
-}
-h2.font-display {
-  font-size: clamp(2rem, 5vw + 0.6rem, 3.7rem);
-  line-height: 1.04;
-  letter-spacing: -0.012em;
-  text-wrap: balance;
-}
-.titulo-cristal {
-  border-radius: clamp(1.4rem, 3.4vw, 2.2rem);
-  padding: clamp(0.55em, 1.6vw, 0.85em) clamp(0.9em, 2.8vw, 1.35em);
-  font-size: clamp(2.2rem, 7.4vw + 0.4rem, 5.1rem) !important;
-  line-height: 1.04 !important;
-  text-wrap: balance;
+section.relative{padding-block:clamp(1.75rem,5vw,3.6rem)}
+h2.font-display{font-size:clamp(2rem,5vw + .6rem,3.7rem);line-height:1.04;letter-spacing:-.012em;text-wrap:balance}
+.titulo-cristal{
+  border-radius:clamp(1.4rem,3.4vw,2.2rem);padding:clamp(.55em,1.6vw,.85em) clamp(.9em,2.8vw,1.35em);
+  font-size:clamp(2.2rem,7.4vw + .4rem,5.1rem)!important;line-height:1.04!important;text-wrap:balance;
   background:
-    radial-gradient(
-      120% 120% at calc(var(--lx) * 100%) calc(var(--ly) * 100%),
-      rgba(255, 255, 255, 0.2),
-      transparent 62%
-    ),
-    linear-gradient(
-      var(--ang),
-      rgba(255, 255, 255, 0.1),
-      rgba(255, 255, 255, 0.015) 50%,
-      rgba(0, 0, 0, 0.3)
-    );
+    radial-gradient(120% 120% at calc(var(--lx) * 100%) calc(var(--ly) * 100%),rgba(255,255,255,.2),transparent 62%),
+    linear-gradient(var(--ang),rgba(255,255,255,.1),rgba(255,255,255,.015) 50%,rgba(0,0,0,.3));
   box-shadow:
-    inset calc((0.5 - var(--lx)) * 12px) calc((0.5 - var(--ly)) * 12px) 8px -5px
-      rgba(255, 255, 255, 0.55),
-    inset calc((var(--lx) - 0.5) * 16px) calc((var(--ly) - 0.5) * 16px) 22px -10px
-      rgba(0, 0, 0, 0.5),
-    calc(var(--sx) * 1.2) calc(var(--sy) + 10px) 54px -12px rgba(0, 0, 0, 0.7),
-    0 2px 6px rgba(0, 0, 0, 0.4);
-}
-.titulo-cristal:after,
-.titulo-cabecera-cristal:before {
-  background: linear-gradient(
-    115deg,
-    #0000 calc(var(--sheen) - 22%),
-    rgba(255, 236, 190, 0.2) var(--sheen),
-    #0000 calc(var(--sheen) + 22%)
-  );
-}
-.titulo-cabecera-cristal {
-  border-radius: 1.1rem;
-  padding: 0.4em 0.95em;
-}
-.logo-cristal,
-.foto-circulo {
-  box-shadow:
-    inset calc((0.5 - var(--lx)) * 10px) calc((0.5 - var(--ly)) * 10px) 8px -5px
-      rgba(255, 236, 190, 0.55),
-    inset calc((var(--lx) - 0.5) * 14px) calc((var(--ly) - 0.5) * 14px) 20px -10px
-      rgba(0, 0, 0, 0.5),
-    calc(var(--sx) * 1.1) calc(var(--sy) + 8px) 46px -10px rgba(189, 167, 122, 0.4),
-    0 10px 30px rgba(0, 0, 0, 0.6);
-}
-.logo-cristal:before,
-.foto-circulo:after {
-  background: linear-gradient(
-    115deg,
-    #0000 calc(var(--sheen) - 20%),
-    rgba(255, 230, 170, 0.28) var(--sheen),
-    #0000 calc(var(--sheen) + 20%)
-  );
-}
-.billete {
-  border-radius: 1.1rem;
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.3),
-    inset 0 0 0 4px var(--billete-borde),
-    inset 0 0 0 5px rgba(255, 255, 255, 0.18),
-    calc(var(--sx) * 1.1) calc(var(--sy) + 4px) calc(30px + var(--lift) * 18px) -8px
-      rgba(0, 0, 0, 0.7);
-}
+    inset calc((.5 - var(--lx)) * 12px) calc((.5 - var(--ly)) * 12px) 8px -5px rgba(255,255,255,.55),
+    inset calc((var(--lx) - .5) * 16px) calc((var(--ly) - .5) * 16px) 22px -10px rgba(0,0,0,.5),
+    calc(var(--sx) * 1.2) calc(var(--sy) + 10px) 54px -12px rgba(0,0,0,.7),
+    0 2px 6px rgba(0,0,0,.4)}
+.titulo-cristal:after,.titulo-cabecera-cristal:before{background:linear-gradient(115deg,#0000 calc(var(--sheen) - 22%),rgba(255,236,190,.2) var(--sheen),#0000 calc(var(--sheen) + 22%))}
+.titulo-cabecera-cristal{border-radius:1.1rem;padding:.4em .95em}
+.logo-cristal,.foto-circulo{box-shadow:
+    inset calc((.5 - var(--lx)) * 10px) calc((.5 - var(--ly)) * 10px) 8px -5px rgba(255,236,190,.55),
+    inset calc((var(--lx) - .5) * 14px) calc((var(--ly) - .5) * 14px) 20px -10px rgba(0,0,0,.5),
+    calc(var(--sx) * 1.1) calc(var(--sy) + 8px) 46px -10px rgba(189,167,122,.4),
+    0 10px 30px rgba(0,0,0,.6)}
+.logo-cristal:before,.foto-circulo:after{background:linear-gradient(115deg,#0000 calc(var(--sheen) - 20%),rgba(255,230,170,.28) var(--sheen),#0000 calc(var(--sheen) + 20%))}
+.billete{border-radius:1.1rem;box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,.3),inset 0 0 0 4px var(--billete-borde),inset 0 0 0 5px rgba(255,255,255,.18),
+    calc(var(--sx) * 1.1) calc(var(--sy) + 4px) calc(30px + var(--lift) * 18px) -8px rgba(0,0,0,.7)}
 
 /* campos y botones con más presencia */
-.campo-cristal {
-  border-radius: 1rem !important;
-  padding: 0.95rem 1.15rem !important;
-  font-size: 1rem;
-}
-.boton-cristal-claro,
-.glass.rounded-full:is(a, button) {
-  min-height: 3rem;
-}
-.boton-cristal-claro {
-  box-shadow:
-    inset 0 1.5px #fff,
-    inset 0 -4px 10px rgba(120, 130, 150, 0.35),
-    0 10px 26px rgba(0, 0, 0, 0.5);
-}
+.campo-cristal{border-radius:1rem!important;padding:.95rem 1.15rem!important;font-size:1rem}
+.boton-cristal-claro,.glass.rounded-full:is(a,button){min-height:3rem}
+.boton-cristal-claro{box-shadow:inset 0 1.5px #fff,inset 0 -4px 10px rgba(120,130,150,.35),0 10px 26px rgba(0,0,0,.5)}
 
 /* ---------- MENÚ LATERAL: desliza con rebote de resorte real ---------- */
-@keyframes jp-panel-in {
-  from {
-    transform: translate3d(100%, 0, 0);
-  }
-  to {
-    transform: translate3d(0, 0, 0);
-  }
-}
-@keyframes jp-panel-out {
-  from {
-    transform: translate3d(0, 0, 0);
-  }
-  to {
-    transform: translate3d(104%, 0, 0);
-  }
-}
-@keyframes jp-velo-in {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-@keyframes jp-velo-out {
-  from {
-    opacity: 1;
-  }
-  to {
-    opacity: 0;
-  }
-}
-@keyframes jp-enlace-in {
-  from {
-    opacity: 0;
-    transform: translate3d(46px, 0, 0) scale(0.94);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-[role="dialog"].inset-y-0.right-0 {
-  right: -6.5rem !important;
-  width: calc(min(86vw, 23rem) + 6.5rem) !important;
-  max-width: none !important;
-  padding: 1.5rem calc(1.5rem + 6.5rem) 1.5rem 1.5rem !important;
-  border-radius: 1.9rem 0 0 1.9rem;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  border-right: 0;
+@keyframes jp-panel-in{from{transform:translate3d(100%,0,0)}to{transform:translate3d(0,0,0)}}
+@keyframes jp-panel-out{from{transform:translate3d(0,0,0)}to{transform:translate3d(104%,0,0)}}
+@keyframes jp-velo-in{from{opacity:0}to{opacity:1}}
+@keyframes jp-velo-out{from{opacity:1}to{opacity:0}}
+@keyframes jp-enlace-in{from{opacity:0;transform:translate3d(46px,0,0) scale(.94)}to{opacity:1;transform:none}}
+[role=dialog].inset-y-0.right-0{
+  right:-6.5rem!important;width:calc(min(86vw,23rem) + 6.5rem)!important;max-width:none!important;
+  padding:1.5rem calc(1.5rem + 6.5rem) 1.5rem 1.5rem!important;
+  border-radius:1.9rem 0 0 1.9rem;border:1px solid rgba(255,255,255,.18);border-right:0;
   background:
-    radial-gradient(120% 70% at 0% 0%, rgba(189, 167, 122, 0.22), transparent 60%),
-    linear-gradient(165deg, rgba(26, 28, 34, 0.84), rgba(8, 9, 11, 0.93)) !important;
-  -webkit-backdrop-filter: blur(30px) saturate(180%);
-  backdrop-filter: blur(30px) saturate(180%);
-  box-shadow:
-    inset 1.5px 0 0 rgba(255, 255, 255, 0.28),
-    inset 0 1.5px 0 rgba(255, 255, 255, 0.22),
-    -30px 0 70px -10px rgba(0, 0, 0, 0.7);
-  will-change: transform;
-  transition: none !important;
-}
-[role="dialog"].inset-y-0.right-0[data-state="open"] {
-  animation: jp-panel-in 1.25s var(--jp-resorte-panel, cubic-bezier(0.34, 1.45, 0.64, 1)) both !important;
-}
-[role="dialog"].inset-y-0.right-0[data-state="closed"] {
-  animation: jp-panel-out 0.42s cubic-bezier(0.5, 0, 0.8, 0.4) both !important;
-}
-[role="dialog"].inset-y-0.right-0 > button.absolute {
-  right: calc(1rem + 6.5rem);
-}
-[role="dialog"].inset-y-0.right-0[data-state="open"] a {
-  animation: jp-enlace-in 0.9s var(--jp-resorte-suave, cubic-bezier(0.34, 1.45, 0.64, 1)) both;
-}
-[role="dialog"].inset-y-0.right-0[data-state="open"] a:nth-child(1) {
-  animation-delay: 0.12s;
-}
-[role="dialog"].inset-y-0.right-0[data-state="open"] a:nth-child(2) {
-  animation-delay: 0.18s;
-}
-[role="dialog"].inset-y-0.right-0[data-state="open"] a:nth-child(3) {
-  animation-delay: 0.24s;
-}
-[role="dialog"].inset-y-0.right-0[data-state="open"] a:nth-child(4) {
-  animation-delay: 0.3s;
-}
-[role="dialog"].inset-y-0.right-0[data-state="open"] a:nth-child(5) {
-  animation-delay: 0.36s;
-}
-[role="dialog"].inset-y-0.right-0[data-state="open"] a:nth-child(6) {
-  animation-delay: 0.42s;
-}
-[role="dialog"].inset-y-0.right-0[data-state="open"] a:nth-child(7) {
-  animation-delay: 0.48s;
-}
-[role="dialog"].inset-y-0.right-0 a {
-  border: 1px solid transparent;
-  border-radius: 1.1rem;
-  padding: 1rem 1.15rem;
-  font-size: 0.82rem;
-  transition:
-    background-color 0.3s,
-    border-color 0.3s,
-    scale 0.35s cubic-bezier(0.3, 1.8, 0.5, 1);
-}
-[role="dialog"].inset-y-0.right-0 a.bg-white\/10 {
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.05));
-  border-color: rgba(255, 255, 255, 0.22);
-  box-shadow:
-    inset 0 1px rgba(255, 255, 255, 0.35),
-    0 8px 20px -8px rgba(0, 0, 0, 0.6);
-}
-[role="dialog"].inset-y-0.right-0 a:active {
-  scale: 0.96;
-}
-.fixed.inset-0.z-50[data-state="open"] {
-  animation: jp-velo-in 0.45s ease-out both !important;
-  -webkit-backdrop-filter: blur(5px);
-  backdrop-filter: blur(5px);
-  background: rgba(0, 0, 0, 0.62) !important;
-}
-.fixed.inset-0.z-50[data-state="closed"] {
-  animation: jp-velo-out 0.35s ease-in both !important;
-}
+    radial-gradient(120% 70% at 0% 0%,rgba(189,167,122,.22),transparent 60%),
+    linear-gradient(165deg,rgba(26,28,34,.84),rgba(8,9,11,.93))!important;
+  -webkit-backdrop-filter:blur(30px) saturate(180%);backdrop-filter:blur(30px) saturate(180%);
+  box-shadow:inset 1.5px 0 0 rgba(255,255,255,.28),inset 0 1.5px 0 rgba(255,255,255,.22),-30px 0 70px -10px rgba(0,0,0,.7);
+  will-change:transform;transition:none!important}
+[role=dialog].inset-y-0.right-0[data-state=open]{animation:jp-panel-in 1.25s var(--jp-resorte-panel,cubic-bezier(.34,1.45,.64,1)) both!important}
+[role=dialog].inset-y-0.right-0[data-state=closed]{animation:jp-panel-out .42s cubic-bezier(.5,0,.8,.4) both!important}
+[role=dialog].inset-y-0.right-0>button.absolute{right:calc(1rem + 6.5rem)}
+[role=dialog].inset-y-0.right-0[data-state=open] a{animation:jp-enlace-in .9s var(--jp-resorte-suave,cubic-bezier(.34,1.45,.64,1)) both}
+[role=dialog].inset-y-0.right-0[data-state=open] a:nth-child(1){animation-delay:.12s}
+[role=dialog].inset-y-0.right-0[data-state=open] a:nth-child(2){animation-delay:.18s}
+[role=dialog].inset-y-0.right-0[data-state=open] a:nth-child(3){animation-delay:.24s}
+[role=dialog].inset-y-0.right-0[data-state=open] a:nth-child(4){animation-delay:.30s}
+[role=dialog].inset-y-0.right-0[data-state=open] a:nth-child(5){animation-delay:.36s}
+[role=dialog].inset-y-0.right-0[data-state=open] a:nth-child(6){animation-delay:.42s}
+[role=dialog].inset-y-0.right-0[data-state=open] a:nth-child(7){animation-delay:.48s}
+[role=dialog].inset-y-0.right-0 a{border:1px solid transparent;border-radius:1.1rem;padding:1rem 1.15rem;font-size:.82rem;
+  transition:background-color .3s,border-color .3s,scale .35s cubic-bezier(.3,1.8,.5,1)}
+[role=dialog].inset-y-0.right-0 a.bg-white\/10{background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.05));border-color:rgba(255,255,255,.22);box-shadow:inset 0 1px rgba(255,255,255,.35),0 8px 20px -8px rgba(0,0,0,.6)}
+[role=dialog].inset-y-0.right-0 a:active{scale:.96}
+.fixed.inset-0.z-50[data-state=open]{animation:jp-velo-in .45s ease-out both!important;-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);background:rgba(0,0,0,.62)!important}
+.fixed.inset-0.z-50[data-state=closed]{animation:jp-velo-out .35s ease-in both!important}
 
 /* ---------- MOVIMIENTO REDUCIDO ---------- */
-@media (prefers-reduced-motion: reduce) {
-  [role="dialog"].inset-y-0.right-0[data-state="open"],
-  [role="dialog"].inset-y-0.right-0[data-state="open"] a {
-    animation: none !important;
-  }
-  .jp-vivo {
-    will-change: auto;
-  }
+@media (prefers-reduced-motion:reduce){
+  [role=dialog].inset-y-0.right-0[data-state=open],[role=dialog].inset-y-0.right-0[data-state=open] a{animation:none!important}
+  .jp-vivo{will-change:auto}
 }
 
 /* =====================================================================
@@ -1615,82 +752,42 @@ h2.font-display {
   padding-block: clamp(6rem, 16vw, 7.5rem) clamp(8rem, 22vw, 9rem);
 }
 @media (min-width: 1024px) {
-  #inicio.relative {
-    padding-block: 7rem 6.5rem;
-  }
+  #inicio.relative { padding-block: 7rem 6.5rem; }
 }
 
 /* Fotografía: reconocible, solo un velo oscuro degradado (más fuerte arriba y abajo) */
-#inicio .hero-foto {
-  filter: saturate(1.08) contrast(1.04);
-  object-position: var(--hero-pos, 50% 28%);
-}
+#inicio .hero-foto { filter: saturate(1.08) contrast(1.04); object-position: var(--hero-pos, 50% 28%); }
 .hero-velo {
   position: absolute;
   inset: 0;
   pointer-events: none;
   background:
-    linear-gradient(
-      to bottom,
-      rgba(0, 0, 0, 0.58) 0,
-      rgba(0, 0, 0, 0.32) 14rem,
-      rgba(0, 0, 0, 0.18) 42%,
-      rgba(0, 0, 0, 0.3) 64%,
-      rgba(8, 9, 11, 0.84) 90%,
-      #08090b 100%
-    ),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.58) 0, rgba(0, 0, 0, 0.32) 14rem, rgba(0, 0, 0, 0.18) 42%, rgba(0, 0, 0, 0.3) 64%, rgba(8, 9, 11, 0.84) 90%, #08090b 100%),
     linear-gradient(to right, rgba(0, 0, 0, 0.4), transparent 58%);
 }
 @media (max-width: 1023px) {
   .hero-velo {
-    background: linear-gradient(
-      to bottom,
-      rgba(0, 0, 0, 0.58) 0,
-      rgba(0, 0, 0, 0.3) 14rem,
-      rgba(0, 0, 0, 0.16) 40%,
-      rgba(0, 0, 0, 0.3) 62%,
-      rgba(8, 9, 11, 0.86) 90%,
-      #08090b 100%
-    );
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.58) 0, rgba(0, 0, 0, 0.3) 14rem, rgba(0, 0, 0, 0.16) 40%, rgba(0, 0, 0, 0.3) 62%, rgba(8, 9, 11, 0.86) 90%, #08090b 100%);
   }
 }
 
 /* Textos de presentación legibles sobre la foto */
-#inicio .hero-texto {
-  text-shadow:
-    0 2px 18px rgba(0, 0, 0, 0.75),
-    0 1px 3px rgba(0, 0, 0, 0.6);
-}
-#inicio .hero-texto p {
-  max-width: 100%;
-  overflow-wrap: anywhere;
-}
-#inicio .hero-texto .text-jp-plata {
-  color: #e4e7ec;
-}
+#inicio .hero-texto { text-shadow: 0 2px 18px rgba(0, 0, 0, 0.75), 0 1px 3px rgba(0, 0, 0, 0.6); }
+#inicio .hero-texto p { max-width: 100%; overflow-wrap: anywhere; }
+#inicio .hero-texto .text-jp-plata { color: #e4e7ec; }
 
 /* Flecha de scroll: entre la tarjeta y la cápsula inferior */
-#inicio .hero-flecha {
-  position: static;
-  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.8);
-}
+#inicio .hero-flecha { position: static; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.8); }
+
 
 /* Tarjeta MANAGER ONLINE: panel de cristal negro translúcido */
-#inicio .manager-contenedor {
-  max-width: min(100%, 36rem);
-}
+#inicio .manager-contenedor { max-width: min(100%, 36rem); }
 /* Escritorio: la foto es vertical y se amplía, así que todo va en una columna izquierda estrecha que no toca el rostro */
 @media (min-width: 1024px) {
   #inicio .manager-contenedor,
-  #inicio .hero-texto {
-    max-width: min(24rem, 29vw);
-  }
-  #inicio .hero-texto .font-display {
-    font-size: clamp(1.35rem, 1.9vw, 1.875rem);
-  }
-  #inicio .titulo-cristal.manager-cristal {
-    font-size: clamp(1.6rem, 2.1vw, 2.25rem) !important;
-  }
+  #inicio .hero-texto { max-width: min(24rem, 29vw); }
+  #inicio .hero-texto .font-display { font-size: clamp(1.35rem, 1.9vw, 1.875rem); }
+  #inicio .titulo-cristal.manager-cristal { font-size: clamp(1.6rem, 2.1vw, 2.25rem) !important; }
 }
 
 #inicio .titulo-cristal.manager-cristal {
@@ -1715,17 +812,10 @@ h2.font-display {
   text-wrap: balance;
 }
 #inicio .titulo-cristal.manager-cristal::after {
-  background: linear-gradient(
-    115deg,
-    transparent calc(var(--sheen, 30%) - 22%),
-    rgba(240, 222, 178, 0.16) var(--sheen, 30%),
-    transparent calc(var(--sheen, 30%) + 22%)
-  );
+  background: linear-gradient(115deg, transparent calc(var(--sheen, 30%) - 22%), rgba(240, 222, 178, 0.16) var(--sheen, 30%), transparent calc(var(--sheen, 30%) + 22%));
 }
 @supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
-  #inicio .titulo-cristal.manager-cristal {
-    background-color: rgba(8, 9, 11, 0.82);
-  }
+  #inicio .titulo-cristal.manager-cristal { background-color: rgba(8, 9, 11, 0.82); }
 }
 
 /* Encabezado: cápsula de cristal esmerilado transparente */
@@ -1733,12 +823,7 @@ h2.font-display {
   border-color: rgba(255, 255, 255, 0.2);
   background:
     radial-gradient(120% 220% at 15% 0%, rgba(255, 255, 255, 0.16), transparent 55%),
-    linear-gradient(
-      145deg,
-      rgba(255, 255, 255, 0.1),
-      rgba(255, 255, 255, 0.03) 55%,
-      rgba(0, 0, 0, 0.2)
-    );
+    linear-gradient(145deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.03) 55%, rgba(0, 0, 0, 0.2));
   -webkit-backdrop-filter: blur(20px) saturate(170%);
   backdrop-filter: blur(20px) saturate(170%);
   box-shadow:
@@ -1756,9 +841,7 @@ h2.font-display {
     0 8px 40px rgba(0, 0, 0, 0.5);
 }
 @supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
-  .cabecera-cristal {
-    background-color: rgba(8, 9, 11, 0.8);
-  }
+  .cabecera-cristal { background-color: rgba(8, 9, 11, 0.8); }
 }
 
 /* Navegación inferior: cápsula de cristal líquido con reflejos */
@@ -1768,12 +851,7 @@ h2.font-display {
   background:
     radial-gradient(130% 160% at 18% 0%, rgba(255, 255, 255, 0.26), transparent 52%),
     radial-gradient(80% 120% at 100% 100%, rgba(189, 167, 122, 0.16), transparent 60%),
-    linear-gradient(
-      160deg,
-      rgba(255, 255, 255, 0.11),
-      rgba(255, 255, 255, 0.025) 50%,
-      rgba(10, 12, 16, 0.4)
-    );
+    linear-gradient(160deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.025) 50%, rgba(10, 12, 16, 0.4));
   -webkit-backdrop-filter: blur(22px) saturate(190%) brightness(1.05);
   backdrop-filter: blur(22px) saturate(190%) brightness(1.05);
   box-shadow:
@@ -1785,220 +863,940 @@ h2.font-display {
 /* =================== /HERO JP WISLEYS =================== */
 
 /* ===== Hero premium: referencia Liquid Glass ===== */
-.cabecera-top {
-  background: transparent !important;
-  border-color: transparent !important;
-  box-shadow: none !important;
-  -webkit-backdrop-filter: none !important;
-  backdrop-filter: none !important;
-}
-.cabecera-top::before,
-.cabecera-top::after {
-  display: none !important;
-}
+.cabecera-top { background: transparent !important; border-color: transparent !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+.cabecera-top::before, .cabecera-top::after { display: none !important; }
 .boton-contrataciones {
   border: 1px solid rgba(255, 255, 255, 0.22);
-  background: linear-gradient(
-    160deg,
-    rgba(255, 255, 255, 0.14),
-    rgba(255, 255, 255, 0.03) 60%,
-    rgba(0, 0, 0, 0.3)
-  );
-  -webkit-backdrop-filter: blur(16px);
-  backdrop-filter: blur(16px);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.35),
-    0 8px 22px -10px rgba(0, 0, 0, 0.7);
-  transition:
-    background 0.3s,
-    transform 0.3s;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.03) 60%, rgba(0, 0, 0, 0.3));
+  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 8px 22px -10px rgba(0, 0, 0, 0.7);
+  transition: background 0.3s, transform 0.3s;
 }
-@media (hover: hover) {
-  .boton-contrataciones:hover {
-    background: rgba(255, 255, 255, 0.16);
-    transform: translateY(-1px);
-  }
-}
-#inicio.relative {
-  padding-top: calc(6.2rem + env(safe-area-inset-top, 0px));
-  padding-bottom: calc(6.5rem + env(safe-area-inset-bottom, 0px));
-}
-#inicio .manager-fila {
-  display: grid;
-  grid-template-columns: 1fr 1.25fr;
-  align-items: center;
-  gap: 0;
-  padding-block: clamp(0.85rem, 3vw, 1.2rem);
-  text-wrap: initial;
-}
-#inicio .manager-col-estado {
-  padding-right: 0.9rem;
-  border-right: 1px solid rgba(255, 255, 255, 0.22);
-}
-#inicio .manager-titulo {
-  font-size: clamp(1.05rem, 5vw, 1.45rem);
-  line-height: 1.12;
-}
-#inicio .manager-col-datos {
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-  padding-left: 0.9rem;
-}
-@media (max-width: 380px) {
-  #inicio .manager-col-datos svg {
-    display: none;
-  }
-}
-#inicio .titulo-cristal.manager-cristal {
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.38),
-    inset 0 -2px 6px -2px rgba(240, 215, 150, 0.55),
-    0 14px 34px -10px rgba(189, 167, 122, 0.28),
-    0 26px 60px -14px rgba(0, 0, 0, 0.7);
-}
-@keyframes jp-hero-in {
-  from {
-    opacity: 0;
-    transform: translateY(14px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-.hero-entra {
-  animation: jp-hero-in 0.9s 0.15s both ease-out;
-}
-.manager-entra {
-  animation: jp-hero-in 1s 0.45s both ease-out;
-}
-@media (prefers-reduced-motion: reduce) {
-  .hero-entra,
-  .manager-entra {
-    animation: none;
-  }
-}
+@media (hover: hover) { .boton-contrataciones:hover { background: rgba(255, 255, 255, 0.16); transform: translateY(-1px); } }
+#inicio.relative { padding-top: calc(6.2rem + env(safe-area-inset-top, 0px)); padding-bottom: calc(6.5rem + env(safe-area-inset-bottom, 0px)); }
+#inicio .manager-fila { display: grid; grid-template-columns: 1fr 1.25fr; align-items: center; gap: 0; padding-block: clamp(0.85rem, 3vw, 1.2rem); text-wrap: initial; }
+#inicio .manager-col-estado { padding-right: 0.9rem; border-right: 1px solid rgba(255, 255, 255, 0.22); }
+#inicio .manager-titulo { font-size: clamp(1.05rem, 5vw, 1.45rem); line-height: 1.12; }
+#inicio .manager-col-datos { display: flex; align-items: center; gap: 0.8rem; padding-left: 0.9rem; }
+@media (max-width: 380px) { #inicio .manager-col-datos svg { display: none; } }
+#inicio .titulo-cristal.manager-cristal { box-shadow: inset 0 1px 0 rgba(255,255,255,.38), inset 0 -2px 6px -2px rgba(240,215,150,.55), 0 14px 34px -10px rgba(189,167,122,.28), 0 26px 60px -14px rgba(0,0,0,.7); }
+@keyframes jp-hero-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.hero-entra { animation: jp-hero-in 0.9s 0.15s both ease-out; }
+.manager-entra { animation: jp-hero-in 1s 0.45s both ease-out; }
+@media (prefers-reduced-motion: reduce) { .hero-entra, .manager-entra { animation: none; } }
 
 /* Marquesinas (hacia la derecha): géneros bajo el hero y redes en el pie */
-.jp-marq {
-  overflow: hidden;
-  white-space: nowrap;
-  padding-block: 0.9rem;
-  border-block: 1px solid rgb(255 255 255 / 0.1);
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
-  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
-}
-.jp-marq > div {
-  display: inline-flex;
-  width: max-content;
-  animation: jp-correr 45s linear infinite reverse;
-}
-.jp-marq:hover > div {
-  animation-play-state: paused;
-}
-.jp-marq-mitad {
-  display: inline-flex;
-}
-.jp-marq-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.9rem;
-  padding-right: 2.5rem;
-  font-family: var(--font-display);
-  font-weight: 700;
-  text-transform: uppercase;
-  font-size: clamp(28px, 5vw, 56px);
-  line-height: 1.1;
-  color: #f4f5f7;
-}
-.jp-marq-sep {
-  color: var(--color-jp-champan);
-  font-size: 0.5em;
-}
-.jp-marq-redes {
-  border-block: 0;
-}
-.jp-marq-redes .jp-marq-item {
-  text-transform: none;
-  font-size: clamp(20px, 3.4vw, 38px);
-  transition: color 0.3s;
-}
-.jp-marq-redes .jp-marq-item:hover {
-  color: var(--color-jp-champan);
-}
-@media (prefers-reduced-motion: reduce) {
-  .jp-marq > div {
-    animation: none;
-  }
-}
+.jp-marq { overflow: hidden; white-space: nowrap; padding-block: 0.9rem; border-block: 1px solid rgb(255 255 255 / 0.1); -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent); }
+.jp-marq > div { display: inline-flex; width: max-content; animation: jp-correr 45s linear infinite reverse; }
+.jp-marq:hover > div { animation-play-state: paused; }
+.jp-marq-mitad { display: inline-flex; }
+.jp-marq-item { display: inline-flex; align-items: center; gap: 0.9rem; padding-right: 2.5rem; font-family: var(--font-display); font-weight: 700; text-transform: uppercase; font-size: clamp(28px, 5vw, 56px); line-height: 1.1; color: #f4f5f7; }
+.jp-marq-sep { color: var(--color-jp-champan); font-size: 0.5em; }
+.jp-marq-redes { border-block: 0; }
+.jp-marq-redes .jp-marq-item { text-transform: none; font-size: clamp(20px, 3.4vw, 38px); transition: color 0.3s; }
+.jp-marq-redes .jp-marq-item:hover { color: var(--color-jp-champan); }
+@media (prefers-reduced-motion: reduce) { .jp-marq > div { animation: none; } }
 
 /* ===== Sin luces en las tarjetas: la luz ahora aparece solo al hacer click ===== */
-.jp-luz,
-.jp-halo {
-  display: none !important;
-}
-.glass::after,
-.titulo-cristal::after,
-#inicio .titulo-cristal.manager-cristal::after,
-.banner-social::after,
-.social-cristal::after,
-.titulo-cabecera-cristal::before {
-  display: none !important;
-}
+.jp-luz, .jp-halo { display: none !important; }
+.glass::after, .titulo-cristal::after, #inicio .titulo-cristal.manager-cristal::after, .banner-social::after, .social-cristal::after, .titulo-cabecera-cristal::before { display: none !important; }
 
 /* Click: destello champagne con chispas */
-.jp-click {
-  position: fixed;
-  z-index: 9999;
-  width: 0;
-  height: 0;
-  pointer-events: none;
-}
+.jp-click { position: fixed; z-index: 9999; width: 0; height: 0; pointer-events: none; }
 .jp-click-destello {
-  position: absolute;
-  left: -34px;
-  top: -34px;
-  width: 68px;
-  height: 68px;
-  border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    rgba(255, 255, 255, 0.85),
-    rgba(255, 232, 180, 0.45) 40%,
-    transparent 70%
-  );
-  mix-blend-mode: screen;
-  animation: jp-destello 0.55s ease-out forwards;
+  position: absolute; left: -34px; top: -34px; width: 68px; height: 68px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.85), rgba(255, 232, 180, 0.45) 40%, transparent 70%);
+  mix-blend-mode: screen; animation: jp-destello 0.55s ease-out forwards;
 }
 .jp-click-chispa {
-  position: absolute;
-  left: -2px;
-  top: -2px;
-  width: 4px;
-  height: 4px;
-  border-radius: 50%;
-  background: #fff3d1;
-  box-shadow: 0 0 6px 1px rgba(255, 220, 150, 0.95);
+  position: absolute; left: -2px; top: -2px; width: 4px; height: 4px; border-radius: 50%;
+  background: #fff3d1; box-shadow: 0 0 6px 1px rgba(255, 220, 150, 0.95);
   animation: jp-chispa 0.65s cubic-bezier(0.1, 0.7, 0.3, 1) forwards;
 }
-@keyframes jp-destello {
-  from {
-    transform: scale(0.2);
-    opacity: 1;
-  }
-  to {
-    transform: scale(1.3);
-    opacity: 0;
-  }
+@keyframes jp-destello { from { transform: scale(0.2); opacity: 1; } to { transform: scale(1.3); opacity: 0; } }
+@keyframes jp-chispa { from { transform: translate(0, 0) scale(1); opacity: 1; } to { transform: translate(var(--dx), var(--dy)) scale(0); opacity: 0; } }
+
+/* ===== Firma de JP WISLEYS (sticker premium sin fondo, reutilizable en toda la página) ===== */
+.firma-jp {
+  display: block; width: 100%; height: auto; user-select: none; -webkit-user-drag: none; pointer-events: none;
+  filter: drop-shadow(0 0 1px rgb(255 255 255 / 0.35)) drop-shadow(0 6px 14px rgb(0 0 0 / 0.55));
 }
-@keyframes jp-chispa {
-  from {
-    transform: translate(0, 0) scale(1);
-    opacity: 1;
-  }
-  to {
-    transform: translate(var(--dx), var(--dy)) scale(0);
-    opacity: 0;
-  }
+
+/* ===== STICKY LIQUID GLASS BIOGRAPHY EXPERIENCE =====
+   Escena de scroll: .bio-escena (alto = recorrido) > .bio-escenario (sticky, 100svh).
+   Variables escritas por JS: --bio-subida (0..1 subida de la tarjeta) y --bio-v (aparición por bloque). */
+.bio-escena { position: relative; height: 420svh; background: var(--color-jp-negro); scroll-margin-top: 0; }
+.bio-escenario {
+  --bio-subida: 0; --bio-global: 0;
+  position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; isolation: isolate; background: var(--color-jp-negro);
 }
+
+/* Capa de fondo independiente: foto original centrada; solo ella recibe desenfoque y oscurecimiento */
+.bio-fondo {
+  position: absolute; inset: 0; z-index: 0; display: flex; align-items: flex-start; justify-content: center; pointer-events: none; overflow: hidden;
+  padding-top: 8.5rem; /* franja del encabezado (firma pequeña en la esquina); la foto arranca justo debajo sin tocarlo */
+  transform: translate3d(0, calc(var(--bio-subida) * -3svh), 0) scale(calc(1 + var(--bio-subida) * 0.04));
+  transform-origin: 50% 70%;
+  filter: blur(calc(var(--bio-subida) * 14px)) brightness(calc(1 - var(--bio-subida) * 0.38));
+  will-change: transform, filter;
+}
+.bio-fondo img {
+  /* Primer plano: el sujeto ocupa todo el ancho y se prolonga hasta el borde inferior (como la portada). */
+  display: block; flex: none; width: min(106vw, calc((100svh - 8.5rem) * 1.2)); max-width: none; height: auto;
+  filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.5));
+}
+.bio-velo {
+  position: absolute; inset: 0;
+  background: radial-gradient(90% 70% at 50% 50%, transparent 55%, rgb(8 9 11 / 0.55) 100%);
+}
+
+/* Presentación: nombre + identificación; se desvanecen suavemente mientras sube el cristal */
+.bio-cabecera {
+  position: absolute; z-index: 1; inset: 4.6rem auto auto 1rem; display: flex; align-items: center; gap: 0.95rem; max-width: calc(100vw - 2rem); text-align: left; pointer-events: none;
+  opacity: calc(1 - var(--bio-subida) * 2.2); transform: translate3d(0, calc(var(--bio-subida) * -3rem), 0);
+}
+.bio-kicker { margin: 0; white-space: nowrap; font-size: 10px; font-weight: 500; letter-spacing: 0.34em; text-transform: uppercase; color: var(--color-jp-champan); }
+.bio-firma { margin: 0; flex: none; width: clamp(7.75rem, 31vw, 9.75rem); }
+/* Raya divisora vertical entre la firma y "BIOGRAFÍA" */
+.bio-divisor { flex: none; align-self: stretch; width: 1px; margin-block: 0.3rem; background: linear-gradient(180deg, transparent, rgb(189 167 122 / 0.95) 25%, rgb(189 167 122 / 0.95) 75%, transparent); }
+
+/* Tarjeta Liquid Glass: sube desde el borde inferior hasta ocupar ~70% de la altura visible */
+.bio-tarjeta {
+  position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; margin-inline: auto; display: flex; flex-direction: column;
+  width: 100%; max-width: 46rem; height: calc(100svh - 4.75rem); min-height: 22rem; max-height: none;
+  padding: 0.9rem clamp(1.1rem, 4vw, 2rem) 0; border: 1px solid rgb(255 255 255 / 0.16); border-bottom: 0;
+  border-radius: 2rem 2rem 0 0;
+  background:
+    radial-gradient(120% 55% at 12% 0%, rgb(255 255 255 / 0.12), transparent 58%),
+    linear-gradient(180deg, rgb(14 15 19 / 0.5), rgb(8 9 11 / 0.74) 55%, rgb(5 6 8 / 0.82)),
+    linear-gradient(170deg, rgb(255 255 255 / 0.05), rgb(255 255 255 / 0.015));
+  -webkit-backdrop-filter: blur(26px) saturate(170%); backdrop-filter: blur(26px) saturate(170%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.4), inset 1px 0 0 rgb(255 255 255 / 0.08), inset -1px 0 0 rgb(255 255 255 / 0.05),
+    inset 0 -1px 0 rgb(189 167 122 / 0.16), 0 -24px 60px -20px rgb(0 0 0 / 0.7), 0 -2px 24px rgb(255 255 255 / 0.04);
+  transform: translate3d(0, calc((1 - var(--bio-subida)) * 105%), 0);
+  opacity: calc(var(--bio-subida) * 6);
+  will-change: transform;
+}
+.bio-tarjeta::before { /* reflejo suave superior */
+  content: ""; position: absolute; inset: 0 0 auto; height: 30%; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.08), transparent);
+}
+.bio-tarjeta-asa { align-self: center; width: 2.6rem; height: 0.28rem; border-radius: 999px; background: rgb(255 255 255 / 0.28); }
+.bio-tarjeta-marca {
+  margin: 0.8rem 0 0.7rem; text-align: center; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: #dfe2e7;
+}
+.bio-tarjeta-marca span { color: var(--color-jp-champan); margin-inline: 0.3em; }
+.bio-tarjeta-scroll {
+  position: relative; flex: 1 1 auto; min-height: 0; overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 0.9rem, #000 calc(100% - 1.4rem), transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 0.9rem, #000 calc(100% - 1.4rem), transparent 100%);
+}
+.bio-contenido { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.4rem; padding-block: 0.6rem 5.5rem; will-change: transform; }
+
+.bio-bloque {
+  --bio-v: 0; position: relative; padding-top: 1.05rem; border-top: 1px solid rgb(255 255 255 / 0.14);
+  opacity: var(--bio-v); transform: translate3d(0, calc((1 - var(--bio-v)) * 1.6rem), 0);
+}
+.bio-bloque p { margin: 0.5rem 0 0; max-width: 40rem; font-size: 1rem; line-height: 1.65; color: #e6e8ec; text-shadow: 0 1px 14px rgb(0 0 0 / 0.5); }
+.bio-num { font-family: var(--font-display); font-size: 0.75rem; letter-spacing: 0.2em; color: var(--color-jp-champan); }
+.bio-titulo { margin: 0.25rem 0 0; font-size: clamp(1.1rem, 2.2vw, 1.45rem); font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; color: #fff; text-shadow: 0 1px 14px rgb(0 0 0 / 0.55); }
+.bio-roles { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; margin: 0.9rem 0 0; padding: 0; list-style: none; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-jp-plata); }
+.bio-roles li + li::before { content: "/"; margin-right: 1.1rem; color: rgb(189 167 122 / 0.7); }
+.bio-generos { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.bio-chip {
+  padding: 0.4rem 0.95rem; border-radius: 999px; font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-jp-hielo);
+  border: 1px solid rgb(255 255 255 / 0.16); background: rgb(255 255 255 / 0.05); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.14);
+  transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+@media (hover: hover) { .bio-chip:hover { background: rgb(189 167 122 / 0.14); border-color: rgb(189 167 122 / 0.5); } }
+/* Cierre: firma centrada debajo de la última marquesina */
+.bio-cierre { display: flex; justify-content: center; border-top: 0; padding-top: 1.1rem; }
+.bio-cierre .firma-jp { width: min(15rem, 72%); }
+
+/* Marquesina lenta Liquid Glass: "Música · Pasión · Disciplina · Visión" (mismo lenguaje que .jp-marq) */
+.bio-marq {
+  position: relative; min-width: 0; margin-top: 1.4rem; overflow: hidden; white-space: nowrap; padding-block: 0.8rem; border-radius: 999px;
+  border: 1px solid rgb(255 255 255 / 0.18); border-top-color: rgb(255 255 255 / 0.34);
+  background: linear-gradient(160deg, rgb(255 255 255 / 0.1), rgb(255 255 255 / 0.03));
+  -webkit-backdrop-filter: blur(14px) saturate(160%); backdrop-filter: blur(14px) saturate(160%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.3), inset 0 -1px 0 rgb(189 167 122 / 0.18), 0 12px 28px -16px rgb(0 0 0 / 0.7);
+}
+.bio-marq::before, .bio-marq::after { content: ""; position: absolute; top: 0; bottom: 0; z-index: 1; width: 14%; pointer-events: none; }
+.bio-marq::before { left: 0; background: linear-gradient(90deg, rgb(10 11 14 / 0.85), transparent); }
+.bio-marq::after { right: 0; background: linear-gradient(270deg, rgb(10 11 14 / 0.85), transparent); }
+.bio-marq-pista { display: inline-flex; width: max-content; animation: bio-correr 50s linear infinite; will-change: transform; }
+.bio-marq-mitad { display: inline-flex; }
+.bio-marq-item {
+  display: inline-flex; align-items: center; gap: 1rem; padding-right: 1.6rem; font-family: var(--font-display); font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.2em; font-size: clamp(0.95rem, 3.4vw, 1.25rem); line-height: 1.2; color: var(--color-jp-hielo);
+  text-shadow: 0 1px 10px rgb(0 0 0 / 0.5);
+}
+.bio-marq-sep { color: var(--color-jp-champan); font-size: 0.55em; }
+@keyframes bio-correr { to { transform: translate3d(-50%, 0, 0); } }
+@media (hover: hover) { .bio-marq:hover .bio-marq-pista { animation-play-state: paused; } }
+
+@media (min-width: 1024px) {
+  .bio-fondo img { width: min(70vw, calc((100svh - 9.75rem) * 1.2)); }
+  .bio-fondo { padding-top: 9.75rem; }
+  .bio-cabecera { inset: 6rem auto auto 2rem; }
+  .bio-firma { width: 11.5rem; }
+  .bio-kicker { font-size: 11px; }
+  .bio-tarjeta { height: calc(100svh - 5rem); max-width: 52rem; border-radius: 2.25rem 2.25rem 0 0; }
+  .bio-bloque p { font-size: 1.05rem; }
+}
+
+/* Alternativa sin backdrop-filter: cristal más denso para mantener legibilidad */
+@supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .bio-tarjeta { background: linear-gradient(170deg, rgb(32 34 40 / 0.88), rgb(12 13 16 / 0.94)); }
+}
+
+/* Movimiento reducido (o sin JS): composición estática, sin sticky ni animación, todo legible */
+.bio-escena[data-estatico="true"] { height: auto !important; }
+.bio-escena[data-estatico="true"] .bio-escenario { position: relative; height: auto; overflow: visible; display: flex; flex-direction: column; padding: 5.5rem 0 0; }
+.bio-escena[data-estatico="true"] .bio-fondo { position: relative; inset: auto; transform: none; filter: none; order: 1; padding-top: 0; align-items: center; }
+.bio-escena[data-estatico="true"] .bio-fondo img { width: auto; max-width: min(88vw, 30rem); max-height: 60svh; }
+.bio-escena[data-estatico="true"] .bio-cabecera { position: relative; inset: auto; order: 0; opacity: 1; transform: none; margin: 0 1.25rem 1rem; }
+.bio-escena[data-estatico="true"] .bio-tarjeta { position: relative; order: 2; height: auto; max-height: none; opacity: 1; transform: none; margin-top: -4rem; }
+.bio-escena[data-estatico="true"] .bio-tarjeta-scroll { overflow: visible; -webkit-mask-image: none; mask-image: none; }
+.bio-escena[data-estatico="true"] .bio-marq { border-radius: 1.25rem; padding-inline: 1rem; white-space: normal; }
+.bio-escena[data-estatico="true"] .bio-marq::before, .bio-escena[data-estatico="true"] .bio-marq::after { display: none; }
+.bio-escena[data-estatico="true"] .bio-marq-pista { animation: none; width: auto; }
+.bio-escena[data-estatico="true"] .bio-marq-mitad + .bio-marq-mitad { display: none; }
+.bio-escena[data-estatico="true"] .bio-marq-mitad { flex-wrap: wrap; }
+.bio-escena[data-estatico="true"] .bio-contenido { transform: none !important; }
+.bio-escena[data-estatico="true"] .bio-bloque { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .bio-escena { height: auto !important; }
+  .bio-escenario { position: relative; height: auto; overflow: visible; display: flex; flex-direction: column; padding: 5.5rem 0 0; }
+  .bio-fondo { position: relative; inset: auto; transform: none; filter: none; order: 1; padding-top: 0; align-items: center; }
+  .bio-fondo img { width: auto; max-width: min(88vw, 30rem); max-height: 60svh; }
+  .bio-cabecera { position: relative; inset: auto; order: 0; opacity: 1; transform: none; margin: 0 1.25rem 1rem; }
+  .bio-tarjeta { position: relative; order: 2; height: auto; max-height: none; opacity: 1; transform: none; margin-top: -4rem; }
+  .bio-tarjeta-scroll { overflow: visible; -webkit-mask-image: none; mask-image: none; }
+  .bio-contenido { transform: none !important; }
+  .bio-bloque { opacity: 1; transform: none; }
+  .bio-marq { border-radius: 1.25rem; padding-inline: 1rem; white-space: normal; }
+  .bio-marq::before, .bio-marq::after { display: none; }
+  .bio-marq-pista { animation: none; width: auto; }
+  .bio-marq-mitad + .bio-marq-mitad { display: none; }
+  .bio-marq-mitad { flex-wrap: wrap; }
+}
+
+/* ===== Rendimiento en móvil / táctil: menos blur, sin capas de mezcla ni animaciones pesadas ===== */
+@media (max-width: 1023px), (hover: none) {
+  .glass, .cristal-sub, .banner-social, .billete, .titulo-cristal, .logo-cristal, .foto-circulo, .jp-luz-tarjeta,
+  .cabecera-cristal, .capsula-cristal, .boton-contrataciones, .bio-tarjeta, .campo-cristal, .social-cristal,
+  [class*="backdrop-blur"] {
+    -webkit-backdrop-filter: blur(5px) !important;
+    backdrop-filter: blur(5px) !important;
+  }
+  #inicio .titulo-cristal.manager-cristal { -webkit-backdrop-filter: blur(6px) !important; backdrop-filter: blur(6px) !important; }
+  .jp-ambiente { display: none !important; }
+  #inicio .hero-foto { filter: none; }
+  .jp-vivo, .jp-activo { will-change: auto; }
+  .jp-marq, .jp-marquesina { -webkit-mask-image: none; mask-image: none; }
+  .jp-marq > div, .jp-marquesina > div { will-change: transform; }
+  .jp-click-destello { mix-blend-mode: normal; }
+  .glass { box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.25), 0 10px 24px -14px rgb(0 0 0 / 0.6) !important; }
+  .bio-fondo img { filter: none; }
+  /* Reduce el coste de composición en pantallas táctiles sin quitar el glitch principal. */
+  .jp-onda-pulso, .jp-onda-capa { will-change: auto; }
+  .jp-prop-ambiente { display: none !important; }
+  .jp-prop[data-tv="corre"] .jp-prop-foto img { animation: none !important; filter: none !important; }
+  .jp-prop[data-tv="corre"] { animation-duration: 1.15s; }
+  .jp-prop[data-tv="corre"] .jp-tv-barras { animation-duration: 0.9s; }
+  .jp-prop[data-tv="corre"] .jp-tv-lineas { animation-duration: 1.15s; }
+  .jp-prop[data-tv="corre"] .jp-tv-banda { animation-duration: 0.9s; }
+  .jp-prop .jp-onda-capa:nth-child(n + 3), .jp-prop .jp-particula { display: none; }
+}
+
+/* Unión con el proyecto final: envoltorio y control de pausa */
+.jp-escena { position: relative; isolation: isolate; }
+.jp-escena[data-jp-motion="paused"] :is(.jp-mancha, .jp-marq > div, .jp-marquesina > div, .bio-marq-pista, .onda-barra, .scroll-flecha, .logo-anim, .revelar, .punto-online-pulso, .hero-texto, .manager-entra) { animation: none !important; }
+.jp-escena[data-jp-motion="paused"] :is(article.glass, li.glass, .billete, .banner-social) { rotate: none !important; translate: none !important; scale: 1 !important; }
+.jp-escena[data-jp-motion="paused"] .jp-halo { display: none; }
+
+/* ===== Movimiento intenso y fluido ===== */
+:root { --lg-blur: 18px; }
+@media (pointer: coarse) { :root { --lg-blur: 12px; } }
+.jp-escena .jp-pagina, .jp-escena footer { overflow-x: clip; }
+
+/* Cambio de página */
+.jp-pagina { animation: jp-pagina 0.5s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+@keyframes jp-pagina { from { opacity: 0; translate: 0 20px; } }
+
+/* La portada entra desde los lados (en CSS, desde el primer cuadro) */
+.jp-escena #inicio .hero-texto { animation: jp-desde-izq 1s cubic-bezier(0.22, 1.15, 0.36, 1) 0.1s backwards; }
+.jp-escena #inicio .manager-entra { animation: jp-desde-der 1s cubic-bezier(0.22, 1.15, 0.36, 1) 0.3s backwards; }
+@keyframes jp-desde-izq { from { opacity: 0; translate: min(-520px, -70vw) 0; } }
+@keyframes jp-desde-der { from { opacity: 0; translate: max(520px, 70vw) 0; } }
+
+/* Tarjetas en movimiento: sin transiciones que compitan ni desenfoque mientras viajan */
+[data-jp-lado] { transition-property: rotate, translate, scale, box-shadow, background-position, background-color, border-color; }
+[data-jp-viajando] { will-change: transform, opacity; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+[data-jp-espera] { opacity: 0; }
+
+/* Botones: crecen, se acercan al cursor y rebotan */
+.jp-escena :is(button:not(.w-full), .boton-cristal-claro, a[class*="rounded-full"], a.cristal-sub):not(:disabled) {
+  transition: scale 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), translate 0.35s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s, color 0.2s, border-color 0.3s, box-shadow 0.35s;
+}
+@media (hover: hover) {
+  .jp-escena :is(button:not(.w-full), .boton-cristal-claro, a[class*="rounded-full"], a.cristal-sub):not(:disabled):hover { scale: 1.08; }
+  .jp-escena :is(article.glass, li.glass, .billete, .banner-social, button.cristal-sub):hover { scale: 1.04; }
+}
+.jp-escena :is(button:not(.w-full), .boton-cristal-claro, a[class*="rounded-full"], a.cristal-sub):not(:disabled):active { scale: 0.9; }
+.jp-escena[data-jp-motion="paused"] :is(button, a, article, li, .billete) { scale: 1 !important; }
+
+.jp-progreso {
+  position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 60; transform-origin: left; scale: 0 1; pointer-events: none;
+  background: linear-gradient(90deg, var(--color-jp-champan), #f4e3b5, #dc2626);
+  box-shadow: 0 0 14px color-mix(in srgb, var(--color-jp-champan) 90%, transparent);
+}
+.jp-particulas { position: fixed; inset: 0; z-index: 70; pointer-events: none; overflow: hidden; }
+.jp-onda, .jp-chispa { position: absolute; border-radius: 50%; }
+.jp-onda {
+  width: 190px; height: 190px; margin: -95px 0 0 -95px; border: 2px solid rgb(255 232 180 / 0.9);
+  background: radial-gradient(circle, rgb(189 167 122 / 0.45), transparent 65%);
+}
+.jp-chispa { width: 9px; height: 9px; margin: -4px 0 0 -4px; background: #ffe8b4; box-shadow: 0 0 10px 2px rgb(189 167 122 / 0.8); }
+
+@media (prefers-reduced-motion: reduce) {
+  .jp-pagina, .jp-escena #inicio .hero-texto, .jp-escena #inicio .manager-entra { animation: none !important; }
+  .jp-escena :is(button, .boton-cristal-claro, a, article, li, .billete) { scale: 1 !important; }
+}
+
+/* ===== Adaptación por dispositivo (data-jp-nivel: alto = PC, medio = móvil, bajo = equipo justo) ===== */
+.jp-escena[data-jp-nivel="medio"], .jp-escena[data-jp-nivel="bajo"] { --lg-blur: 10px; }
+/* Móvil: sin sombras gigantes ni desenfoques extra en cada tarjeta; la composición queda en la GPU */
+.jp-escena:not([data-jp-nivel="alto"]) :is(.glass, .banner-social, .billete, .cristal-sub) { transition-property: opacity, background-color, border-color; }
+.jp-escena:not([data-jp-nivel="alto"]) :is(button, a, article, li, .billete):hover { scale: 1 !important; }
+.jp-escena[data-jp-nivel="bajo"] :is(.glass, .titulo-cristal, .banner-social, .cristal-sub, .bio-tarjeta, .bio-marq, .capsula-cristal, .cabecera-cristal, .manager-cristal) {
+  -webkit-backdrop-filter: blur(4px) !important; backdrop-filter: blur(4px) !important;
+}
+.jp-escena[data-jp-nivel="bajo"] .bio-fondo { filter: none; }
+.jp-escena[data-jp-nivel="bajo"] :is(.hero-texto, .manager-entra) { animation-duration: 0.6s; }
+.jp-escena[data-jp-nivel="bajo"] .jp-progreso { display: none; }
+.jp-escena[data-jp-nivel="bajo"] .jp-marq > div { animation-duration: 70s; }
+.jp-escena[data-jp-nivel="bajo"] .jp-onda-pulso { animation: none; }
+.jp-escena[data-jp-nivel="bajo"] .jp-onda-capa { animation-duration: 14s; }
+.jp-escena[data-jp-nivel="bajo"] .jp-tv-ruido { display: none !important; }
+.jp-escena[data-jp-nivel="bajo"] .jp-prop-ambiente { display: none !important; }
+.jp-escena[data-jp-nivel="bajo"] .jp-prop-cristal { -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+
+/* =====================================================================
+   MI PROPUESTA MUSICAL · dos tarjetas Liquid Glass con la foto original,
+   una onda por tarjeta e interferencia de TV al entrar (una sola vez)
+   ===================================================================== */
+.jp-prop {
+  --oro: #D6B46A; --oro-vivo: #FFD98A; --plata: #E5E7EB; --carmesi: #D9273F;
+  position: relative; isolation: isolate; overflow: hidden; min-width: 0; display: flex; flex-direction: column;
+  border-radius: clamp(1.4rem, 3vw, 2rem); background: #050505;
+  border: 1px solid rgb(229 231 235 / 0.34); border-top-color: rgb(255 217 138 / 0.65);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.4), inset 0 0 0 1px rgb(214 180 106 / 0.12), 0 30px 70px -26px rgb(0 0 0 / 0.9), 0 0 38px -18px rgb(214 180 106 / 0.45);
+}
+.jp-prop::after { /* borde que se ilumina */
+  content: ""; position: absolute; inset: 0; z-index: 6; border-radius: inherit; padding: 1.5px; pointer-events: none;
+  background: linear-gradient(135deg, rgb(255 217 138 / 0.95), rgb(229 231 235 / 0.2) 35%, transparent 55%, rgb(217 39 63 / 0.55) 85%, rgb(255 217 138 / 0.8));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude;
+  opacity: 0.55;
+}
+.jp-prop-ambiente { /* la misma foto, desenfocada, como luz ambiental de toda la tarjeta */
+  position: absolute; inset: 0; z-index: -2; background-size: cover; background-position: 70% 50%;
+  filter: blur(22px) brightness(0.42) saturate(1.1); transform: scale(1.25);
+}
+.jp-prop-foto { position: relative; width: 100%; aspect-ratio: 16 / 9; flex: none; overflow: hidden; }
+.jp-prop-foto img { display: block; width: 100%; height: 100%; object-fit: cover; /* misma proporción 16:9, sin recortes ni deformación */
+  -webkit-mask-image: linear-gradient(to bottom, #000 82%, transparent 100%); mask-image: linear-gradient(to bottom, #000 82%, transparent 100%); }
+.jp-prop-foto::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to bottom, rgb(5 5 5 / 0.18), rgb(5 5 5 / 0.05) 40%, rgb(5 5 5 / 0.5)); }
+
+/* Panel de cristal con los géneros integrados en la superficie */
+.jp-prop-cristal {
+  position: relative; flex: 1; padding: clamp(1rem, 3vw, 1.5rem) clamp(1rem, 3.4vw, 1.75rem) clamp(1.1rem, 3vw, 1.6rem);
+  background: radial-gradient(120% 80% at 10% 0%, rgb(255 217 138 / 0.14), transparent 60%), linear-gradient(180deg, rgb(255 255 255 / 0.09), rgb(5 5 5 / 0.3));
+  border-top: 1px solid rgb(229 231 235 / 0.3); box-shadow: inset 0 1px 0 rgb(255 217 138 / 0.35), inset 0 0 40px rgb(255 255 255 / 0.03);
+  -webkit-backdrop-filter: blur(14px) saturate(150%); backdrop-filter: blur(14px) saturate(150%);
+}
+@media (max-width: 1023px), (hover: none) { .jp-prop-cristal { -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); } }
+.jp-prop-texto h3 {
+  margin: 0; font-size: clamp(1.45rem, 5.4vw, 2.1rem); font-weight: 800; letter-spacing: 0.06em; line-height: 1.05;
+  background: linear-gradient(180deg, #fff 0%, #E5E7EB 45%, #D6B46A 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.jp-prop-texto p { margin: 0.3rem 0 0; font-size: clamp(0.66rem, 2.2vw, 0.78rem); letter-spacing: 0.34em; text-transform: uppercase; color: var(--oro); }
+.jp-prop-lista { display: grid; grid-template-columns: 1fr 1fr; margin: 0.9rem 0 0; padding: 0; list-style: none; }
+.jp-prop-lista li { position: relative; min-width: 0; padding: clamp(0.7rem, 2.6vw, 1rem) 0.6rem; text-align: center; }
+.jp-prop-lista li::before { /* separador dorado */
+  content: ""; position: absolute; left: 6%; right: 6%; top: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, rgb(214 180 106 / 0.85), transparent);
+}
+.jp-prop-lista li:nth-child(odd)::after {
+  content: ""; position: absolute; right: 0; top: 22%; bottom: 22%; width: 1px;
+  background: linear-gradient(180deg, transparent, rgb(214 180 106 / 0.7), transparent);
+}
+.jp-prop-lista li span {
+  display: inline-block; max-width: 100%; font-size: clamp(0.92rem, 3.9vw, 1.3rem); font-weight: 700; letter-spacing: 0.05em; line-height: 1.15; overflow-wrap: anywhere;
+  background: linear-gradient(180deg, #fff, #E5E7EB 55%, #aeb3bb); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+
+/* ---------- Onda: una por tarjeta, a su bpm ---------- */
+.jp-onda-caja {
+  position: absolute; left: 0; right: 0; bottom: 5%; height: 21%; z-index: 2; pointer-events: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+.jp-onda-pulso { position: absolute; inset: 0; overflow: hidden; transform-origin: 50% 50%; animation: jp-latido var(--beat, 0.47s) ease-out infinite; will-change: transform; }
+.jp-onda-capa { position: absolute; top: 0; left: 0; width: 150%; height: 100%; overflow: visible; animation: jp-fluir var(--v, 8s) linear infinite; will-change: transform; }
+.jp-onda-brillo { opacity: 0.28; } .jp-onda-tubo { opacity: 0.4; } .jp-onda-rojo { opacity: 0.9; animation-direction: reverse; } .jp-onda-plata { animation-direction: reverse; }
+@keyframes jp-fluir { to { transform: translate3d(-33.3333%, 0, 0); } }
+@keyframes jp-latido { 0% { transform: scaleY(1.28); } 100% { transform: scaleY(0.92); } }
+.jp-particula {
+  position: absolute; bottom: 20%; width: 3px; height: 3px; border-radius: 50%; background: #FFD98A; box-shadow: 0 0 6px 1px rgb(255 217 138 / 0.8);
+  opacity: 0; animation: jp-chisp var(--t, 4s) ease-in-out var(--r, 0s) infinite;
+}
+.jp-prop-crossover .jp-particula:nth-of-type(odd) { background: #D9273F; box-shadow: 0 0 6px 1px rgb(217 39 63 / 0.8); }
+@keyframes jp-chisp { 0%, 100% { opacity: 0; transform: translateY(0); } 40% { opacity: 0.9; } 80% { opacity: 0; transform: translateY(-34px); } }
+.jp-prop[data-vivo="0"] :is(.jp-onda-pulso, .jp-onda-capa, .jp-particula) { animation-play-state: paused; } /* fuera de pantalla no se anima */
+
+/* ---------- Interferencia de TV (una sola vez al entrar) ---------- */
+.jp-prop[data-tv="espera"] { opacity: 0; }
+.jp-prop-tv { position: absolute; inset: 0; z-index: 7; pointer-events: none; overflow: hidden; border-radius: inherit; display: none; }
+.jp-prop[data-tv="corre"] .jp-prop-tv { display: block; }
+.jp-prop-tv i { position: absolute; inset: 0; opacity: 0; }
+.jp-tv-barras { background: repeating-linear-gradient(90deg, rgb(255 0 0 / 0.55) 0 4%, rgb(0 255 0 / 0.45) 4% 8%, rgb(0 0 255 / 0.55) 8% 12%, rgb(255 255 255 / 0.4) 12% 16%, transparent 16% 20%); }
+.jp-tv-lineas { background: repeating-linear-gradient(0deg, rgb(0 0 0 / 0.38) 0 1px, transparent 1px 3px); }
+.jp-tv-ruido { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.8'/%3E%3C/svg%3E"); background-size: 160px; }
+.jp-tv-banda { inset: auto 0 auto 0 !important; height: 9%; background: linear-gradient(180deg, transparent, rgb(255 255 255 / 0.22), transparent); }
+
+.jp-prop[data-tv="corre"] { animation: jp-tv-tarjeta 1.7s linear both; }
+.jp-prop[data-tv="corre"] .jp-prop-foto img, .jp-prop[data-tv="corre"] .jp-prop-ambiente { animation: jp-tv-nitidez 1.5s ease-out both; }
+.jp-prop[data-tv="corre"]::after { animation: jp-tv-borde 1.7s ease-out both; }
+.jp-prop[data-tv="corre"] .jp-prop-texto { animation: jp-tv-texto 0.7s ease-out var(--d, 0.8s) both; }
+.jp-prop[data-tv="corre"] .jp-onda-caja { animation: jp-tv-onda 0.9s cubic-bezier(0.22, 1, 0.36, 1) 1s both; }
+.jp-prop[data-tv="corre"] .jp-tv-barras { animation: jp-tv-barras 1.3s steps(14, end) both; }
+.jp-prop[data-tv="corre"] .jp-tv-lineas { animation: jp-tv-lineas 1.7s ease-out both; }
+.jp-prop[data-tv="corre"] .jp-tv-ruido { animation: jp-tv-ruidoa 1.4s steps(5, end) both; }
+.jp-prop[data-tv="corre"] .jp-tv-banda { animation: jp-tv-banda 1.2s linear both; }
+.jp-prop[data-lite="1"] .jp-tv-ruido { display: none; }
+
+@keyframes jp-tv-tarjeta {
+  0% { opacity: 0; transform: translate3d(-16px, 0, 0) skewX(-7deg); }
+  7% { opacity: 1; transform: translate3d(11px, 0, 0) skewX(4deg); }
+  15% { transform: translate3d(-7px, 0, 0) skewX(-3deg); }
+  24% { transform: translate3d(5px, 0, 0) skewX(2deg); }
+  38% { transform: translate3d(-3px, 0, 0) skewX(-1deg); }
+  60% { transform: translate3d(1px, 0, 0); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes jp-tv-nitidez { 0% { filter: blur(12px) brightness(1.4) contrast(1.3); } 100% { filter: none; } }
+.jp-prop[data-tv="corre"] .jp-prop-ambiente { animation-name: jp-tv-nitidez-amb; }
+@keyframes jp-tv-nitidez-amb { 0% { filter: blur(30px) brightness(0.7); } 100% { filter: blur(22px) brightness(0.42) saturate(1.1); } }
+@keyframes jp-tv-borde { 0% { opacity: 0.05; } 100% { opacity: 0.55; } }
+@keyframes jp-tv-texto { 0% { opacity: 0; transform: translate3d(0, 8px, 0); } 100% { opacity: 1; transform: none; } }
+@keyframes jp-tv-onda { 0% { clip-path: inset(-20% 100% -20% 0); } 100% { clip-path: inset(-20% 0 -20% 0); } }
+@keyframes jp-tv-barras { 0% { opacity: 0.55; transform: translateX(-3%); } 30% { opacity: 0.35; transform: translateX(2%); } 100% { opacity: 0; transform: translateX(0); } }
+@keyframes jp-tv-lineas { 0% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes jp-tv-ruidoa { 0% { opacity: 0.4; background-position: 0 0; } 25% { background-position: -40px 22px; } 50% { background-position: 30px -50px; } 75% { background-position: -60px -20px; } 100% { opacity: 0; background-position: 20px 40px; } }
+@keyframes jp-tv-banda { 0% { opacity: 0.9; top: -10%; } 100% { opacity: 0; top: 105%; } }
+
+/* Ruido ligero sobre toda la página mientras entra una tarjeta */
+.jp-tv-ruido-pagina {
+  position: fixed; inset: 0; z-index: 80; pointer-events: none; opacity: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='1' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.7'/%3E%3C/svg%3E"), repeating-linear-gradient(0deg, rgb(0 0 0 / 0.14) 0 1px, transparent 1px 3px);
+}
+.jp-tv-ruido-pagina[data-on="1"] { animation: jp-tv-pagina 1.4s steps(6, end) both; }
+@keyframes jp-tv-pagina { 0% { opacity: 0; } 15% { opacity: 0.1; } 60% { opacity: 0.06; } 100% { opacity: 0; } }
+@media (max-width: 1023px), (hover: none) { .jp-tv-ruido-pagina { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .jp-prop, .jp-prop * { animation: none !important; }
+  .jp-prop[data-tv] { opacity: 1; }
+  .jp-prop-tv, .jp-tv-ruido-pagina { display: none !important; }
+}
+.jp-escena[data-jp-motion="paused"] .jp-prop :is(.jp-onda-pulso, .jp-onda-capa, .jp-particula) { animation: none; }
+.jp-escena[data-jp-nivel="bajo"] .jp-prop-ambiente { filter: brightness(0.4); transform: none; }
+.jp-escena[data-jp-nivel="bajo"] .jp-onda-brillo, .jp-escena[data-jp-nivel="bajo"] .jp-particula { display: none; }
+
+/* Contratación: controles contenidos y adaptables a pantallas estrechas. */
+.jp-selector-pista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.5rem), 1fr));
+  gap: 0.4rem;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: 0.3rem;
+  border: 1px solid rgb(255 255 255 / 12%);
+  border-radius: 1rem;
+  background: rgb(255 255 255 / 5%);
+  box-sizing: border-box;
+}
+.jp-selector-opcion {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  min-height: 2.65rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0.55rem 0.55rem;
+  border: 1px solid transparent;
+  border-radius: 0.75rem;
+  color: rgb(226 232 240 / 88%);
+  font-size: 0.78rem;
+  line-height: 1.25;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  box-sizing: border-box;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.jp-selector-opcion > span { min-width: 0; overflow-wrap: anywhere; }
+.jp-selector-opcion.is-active {
+  color: #17130b;
+  border-color: rgb(255 231 170 / 72%);
+  background: linear-gradient(135deg, #f0d99c, #b9944f);
+  box-shadow: 0 2px 12px rgb(201 164 91 / 20%), inset 0 1px 0 rgb(255 255 255 / 65%);
+  font-weight: 700;
+}
+.jp-selector-evento { align-items: flex-start; flex-direction: column; justify-content: center; text-align: left; }
+.jp-selector-evento small { max-width: 100%; font-size: 0.64rem; line-height: 1.25; opacity: 0.82; white-space: normal; overflow-wrap: anywhere; }
+.jp-proceso-capsulas {
+  display: flex;
+  gap: 0.45rem;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  padding: 0.15rem 0 0.55rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgb(201 164 91 / 55%) transparent;
+  -webkit-overflow-scrolling: touch;
+}
+.jp-proceso-paso {
+  display: inline-flex;
+  flex: 0 0 auto;
+  min-height: 2.55rem;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid rgb(255 255 255 / 16%);
+  border-radius: 0.85rem;
+  background: rgb(255 255 255 / 6%);
+  color: rgb(241 245 249 / 88%);
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+/* Evita que textos largos, presupuestos o campos internos ensanchen el fieldset. */
+.jp-selector-pista, .jp-selector-pista *,
+.jp-luz-tarjeta, .jp-luz-tarjeta > *,
+form.grid > *, form fieldset, form fieldset > *, form fieldset .grid > * {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+form fieldset p, form fieldset span, form fieldset label,
+form fieldset button, form fieldset [role="radiogroup"] {
+  overflow-wrap: anywhere;
+}
+@media (min-width: 1024px) {
+  .jp-selector-pista { grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); }
+}
+@media (max-width: 640px) {
+  .jp-proceso-capsulas { gap: 0.35rem; margin-bottom: 0.65rem; }
+  .jp-proceso-paso { min-height: 2.2rem; padding: 0.35rem 0.55rem; font-size: 0.65rem; }
+  .jp-selector-pista { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.35rem; border-radius: 0.85rem; }
+  .jp-selector-opcion { min-height: 2.5rem; padding: 0.48rem 0.42rem; font-size: 0.7rem; }
+  .jp-selector-evento small { font-size: 0.62rem; }
+  form fieldset { padding-inline: clamp(0.85rem, 4vw, 1.25rem); }
+  form fieldset .text-2xl { font-size: clamp(1.25rem, 6vw, 1.5rem); overflow-wrap: anywhere; }
+  form fieldset .text-sm, form fieldset .text-xs { overflow-wrap: anywhere; }
+  form fieldset button { max-width: 100%; }
+}
+@media (max-width: 360px) {
+  .jp-selector-pista { grid-template-columns: minmax(0, 1fr); }
+  .jp-selector-opcion { align-items: center; text-align: center; }
+  .jp-selector-evento { align-items: flex-start; text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .jp-selector-opcion { transition: none; }
+}
+
+/* ── Redes oficiales: carrusel horizontal infinito (Liquid Glass) ── */
+.redes-carrusel { position: relative; --redes-ancho: min(78vw, 19rem); --redes-gap: 1rem; }
+.redes-ventana {
+  position: relative; overflow: hidden; touch-action: pan-y; cursor: grab; perspective: 1100px;
+  user-select: none; -webkit-user-select: none; padding: 0.9rem 0 1.4rem; margin-inline: auto;
+  opacity: 0; transition: opacity 0.5s; animation: redes-visible 0.4s 1.2s forwards;
+}
+.redes-ventana[data-listo] { opacity: 1; animation: none; }
+@keyframes redes-visible { to { opacity: 1; } }
+.redes-ventana.arrastrando { cursor: grabbing; }
+.redes-ventana:focus-within { outline: none; }
+.redes-pista { position: relative; display: flex; gap: var(--redes-gap); margin: 0; padding: 0; list-style: none; will-change: transform; }
+.redes-item {
+  flex: 0 0 var(--redes-ancho);
+  transform: rotateY(calc(var(--d, 0) * -16deg)) scale(calc(1 - var(--ad, 0) * 0.09));
+  opacity: calc(1 - var(--ad, 0) * 0.4);
+}
+.redes-tarjeta {
+  position: relative; isolation: isolate; display: flex; flex-direction: column; justify-content: flex-end;
+  align-items: flex-start; gap: 1rem; min-height: clamp(15rem, 62vw, 19rem); padding: 1.25rem; overflow: hidden;
+  color: #fff; text-decoration: none; border-radius: 1.75rem; -webkit-tap-highlight-color: transparent;
+  background: linear-gradient(150deg, color-mix(in srgb, var(--marca, #fff) 34%, rgb(10 10 12 / 0.55)), rgb(10 10 12 / 0.72));
+  backdrop-filter: blur(18px) saturate(160%); -webkit-backdrop-filter: blur(18px) saturate(160%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.35), inset 0 -14px 30px rgb(0 0 0 / 0.3), 0 18px 40px -18px rgb(0 0 0 / 0.7),
+    0 0 calc((1 - var(--ad, 1)) * 42px) calc((1 - var(--ad, 1)) * -8px) color-mix(in srgb, var(--marca, #fff) 80%, transparent);
+}
+.redes-tarjeta::before {
+  content: ""; position: absolute; inset: 0; z-index: 3; padding: 1px; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(135deg, rgb(255 255 255 / 0.8), rgb(255 255 255 / 0.08) 30%, color-mix(in srgb, var(--marca, #fff) 75%, transparent) 55%, rgb(255 255 255 / 0.5) 80%, rgb(255 255 255 / 0.06));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+.redes-tarjeta:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.redes-fondo { position: absolute; inset: 0; z-index: -2; background-size: cover; background-position: center; transform: scale(1.08); }
+.redes-fondo::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--marca, #fff) 20%, transparent), rgb(8 8 10 / 0.55) 45%, rgb(8 8 10 / 0.9));
+}
+.redes-brillo {
+  position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: calc(1 - var(--ad, 1));
+  background: linear-gradient(115deg, transparent 30%, rgb(255 255 255 / 0.24) 50%, transparent 70%);
+  background-size: 260% 100%; background-position: calc(50% + var(--d, 0) * -70%) 0;
+}
+.redes-tarjeta .social-cristal { width: 4rem; height: 4rem; }
+.redes-tarjeta .social-cristal svg { width: 2.1rem; height: 2.1rem; }
+.redes-texto { display: flex; flex-direction: column; gap: 0.25rem; text-shadow: 0 1px 10px rgb(0 0 0 / 0.9); }
+.redes-nombre { font-size: 0.95rem; font-weight: 600; letter-spacing: 0.25em; text-transform: uppercase; color: var(--color-jp-hielo); }
+.redes-usuario { font-size: clamp(1.1rem, 4.4vw, 1.3rem); font-weight: 600; color: #fff; overflow-wrap: anywhere; }
+.redes-boton {
+  display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; padding: 0.65rem 1.1rem; border-radius: 999px;
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase;
+  background: rgb(255 255 255 / 0.14); border: 1px solid rgb(255 255 255 / 0.35); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+}
+.redes-tarjeta:hover .redes-boton { background: rgb(255 255 255 / 0.26); }
+.redes-flecha {
+  position: absolute; top: calc(50% - 1.5rem); z-index: 4; display: inline-flex; align-items: center; justify-content: center;
+  width: 2.9rem; height: 2.9rem; border-radius: 999px; color: #fff; cursor: pointer;
+  background: rgb(14 14 18 / 0.55); border: 1px solid rgb(255 255 255 / 0.35); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.3), 0 8px 20px rgb(0 0 0 / 0.4); transition: background 0.2s, scale 0.2s;
+}
+.redes-flecha:hover { background: rgb(255 255 255 / 0.2); }
+.redes-flecha:active { scale: 0.94; }
+.redes-flecha:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.redes-flecha-izq { left: 0.25rem; }
+.redes-flecha-der { right: 0.25rem; }
+.redes-controles { display: flex; justify-content: center; }
+.redes-auto {
+  display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; padding: 0.5rem 1.1rem; border-radius: 999px; cursor: pointer;
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--color-jp-hielo);
+  background: rgb(255 255 255 / 0.08); border: 1px solid rgb(255 255 255 / 0.25);
+}
+.redes-auto:hover { background: rgb(255 255 255 / 0.16); }
+.redes-auto:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (min-width: 640px) { .redes-carrusel { --redes-ancho: 18rem; } }
+@media (min-width: 1024px) {
+  .redes-carrusel { --redes-ancho: 20rem; --redes-gap: 1.25rem; }
+  .redes-ventana {
+    max-width: calc(3 * var(--redes-ancho) + 3 * var(--redes-gap));
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  }
+  .redes-flecha-izq { left: 0; }
+  .redes-flecha-der { right: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .redes-item { transform: none; }
+  .redes-flecha, .redes-ventana { transition: none; }
+}
+
+/* ── Tarifas 2027: colección de billetes verdes JP WISLEYS ── */
+.bj-lista, .bj-doc { --bj-mor: #183d2b; --bj-mor2: #315f43; --bj-rosa: #d8c99f; --bj-marfil: #f4f0df; --bj-oro: #b9a66c; --bj-verde: #315f43;
+  --bj-guil-c: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Cg fill='none' stroke='%23315f43' stroke-width='.6' stroke-opacity='.55'%3E%3Cpath d='M0 12Q12 0 24 12T48 12'/%3E%3Cpath d='M0 12Q12 24 24 12T48 12'/%3E%3Cpath d='M0 6Q12-6 24 6T48 6'/%3E%3Cpath d='M0 18Q12 30 24 18T48 18'/%3E%3C/g%3E%3C/svg%3E");
+  --bj-guil-m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Cg fill='none' stroke='%23183d2b' stroke-width='.6'%3E%3Cpath d='M0 12Q12 0 24 12T48 12'/%3E%3Cpath d='M0 12Q12 24 24 12T48 12'/%3E%3Cpath d='M0 6Q12-6 24 6T48 6'/%3E%3Cpath d='M0 18Q12 30 24 18T48 18'/%3E%3C/g%3E%3C/svg%3E");
+  --bj-ruido: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .2 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.bj-lista { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.1rem; margin: 0; padding: 0; list-style: none; }
+@media (min-width: 768px) {
+  .bj-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+}
+.bj-item-tarjeta { width: 100%; min-width: 0; }
+.bj-item { container-type: inline-size; perspective: 900px; }
+.bj-billete, .bj-tarjeta {
+  position: relative; display: block; box-sizing: border-box; overflow: clip; text-decoration: none; -webkit-tap-highlight-color: transparent;
+  transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.5s;
+}
+.bj-billete {
+  aspect-ratio: 2 / 1; padding: 2.4cqw; border-radius: 0.45rem; color: var(--bj-mor);
+  background: var(--bj-guil-c) 0 0 / 48px 24px, linear-gradient(135deg, #244b35, #426b4b 55%, #193c2a);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.38), inset 0 0 0 1px #a8b78e, 0 0 0 1px #183d2b, 0 18px 36px -14px rgb(0 0 0 / 0.85);
+}
+.bj-papel {
+  position: relative; isolation: isolate; display: grid; grid-template-rows: auto 1fr auto; gap: 0.6cqw; height: 100%; padding: 1.6cqw 2.2cqw;
+  border-radius: 0.16rem; background: radial-gradient(ellipse at center, #f8f6e9 0%, #e8edda 70%, #d5e0c8 100%);
+  box-shadow: inset 0 0 0 1px #315f43, inset 0 0 0 3px #f4f0df, inset 0 0 0 4px rgb(49 95 67 / 0.65), inset 0 0 0 7px rgb(49 95 67 / 0.14);
+}
+.bj-papel::before { content: ""; position: absolute; inset: 8px; z-index: -1; border: 1px solid rgb(49 95 67 / 0.55); background: var(--bj-guil-m) 0 0 / 48px 24px; opacity: 0.22; }
+.bj-papel::after { content: "JP WISLEYS · PIEZA DE COLECCIÓN · NO ES DINERO DE CURSO LEGAL"; position: absolute; left: 50%; top: 53%; z-index: -1; transform: translate(-50%, -50%) rotate(-17deg); pointer-events: none; color: rgb(31 75 48 / 0.075); font-family: Georgia, serif; font-size: max(10px, 4.2cqw); font-weight: 900; letter-spacing: 0.13em; white-space: nowrap; }
+.bj-reflejo {
+  position: absolute; inset: 0; z-index: 3; pointer-events: none;
+  background: linear-gradient(110deg, transparent 35%, rgb(255 255 255 / 0.42) 50%, transparent 65%); background-size: 260% 100%; background-position: 130% 0;
+  transition: background-position 1.1s ease;
+}
+.bj-cab { display: flex; align-items: center; justify-content: space-between; gap: 2cqw; border-bottom: 1px solid rgb(49 95 67 / 0.45); padding-bottom: 0.6cqw; }
+.bj-lema { color: #315f43; font-family: Georgia, serif; font-size: max(8px, 2.1cqw); font-weight: 800; letter-spacing: 0.16em; white-space: nowrap; }
+.bj-num { margin-right: auto; margin-left: 1cqw; font-family: Georgia, serif; font-size: max(8px, 1.8cqw); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #315f43; text-align: right; }
+.bj-roseta { flex-shrink: 0; width: max(24px, 7cqw); height: max(24px, 7cqw); color: #315f43; }
+.bj-roseta circle { stroke: #315f43; }
+.bj-cuerpo { display: grid; grid-template-columns: 25cqw 1.5cqw minmax(0, 1fr); gap: 2cqw; align-items: center; padding-block: 0.5cqw; min-height: 0; }
+.bj-medallon { position: relative; aspect-ratio: 0.86; min-width: 0; padding: 1.2cqw; border-radius: 48% 48% 46% 46%; background: repeating-radial-gradient(circle, #d9e2cc 0 2px, #a8bb9a 3px 4px); border: 2px solid #315f43; box-shadow: 0 0 0 2px #f5f1df, 0 0 0 3px #315f43, 0 0.4rem 0.9rem -0.3rem rgb(24 61 43 / 0.35); overflow: hidden; }
+.bj-medallon::before { content: ""; position: absolute; inset: 4px; border: 1px dotted rgb(24 61 43 / 0.7); border-radius: inherit; z-index: 1; pointer-events: none; }
+.bj-retrato { display: block; width: 100%; height: 100%; object-fit: contain; }
+.bj-cinta { position: relative; align-self: stretch; overflow: hidden; border-radius: 999px; background: repeating-linear-gradient(180deg, #6c956d 0 3px, #dce7d2 3px 6px, #9eb892 6px 9px); box-shadow: inset 0 0 0 1px rgb(24 61 43 / 0.4); }
+.bj-cinta::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 30%, rgb(255 255 255 / 0.7) 50%, transparent 70%); background-size: 100% 300%; background-position: 0 150%; }
+.bj-centro { display: flex; flex-direction: column; gap: 0.75cqw; min-width: 0; }
+.bj-nombre { font-family: Georgia, serif; font-size: max(10px, 2.7cqw); font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; line-height: 1.12; color: #244b35; overflow-wrap: anywhere; }
+.bj-valor { font-family: Georgia, var(--font-display); font-size: max(25px, 8.5cqw); font-weight: 900; line-height: 1; white-space: nowrap; color: #183d2b; text-shadow: 0 1px 0 rgb(255 255 255 / 0.8), 0 2px 2px rgb(49 95 67 / 0.25); }
+.bj-valor small { margin-left: 0.3em; font-size: 0.38em; letter-spacing: 0.12em; color: #315f43; }
+.bj-valor-txt { font-size: max(18px, 5.8cqw); letter-spacing: 0.04em; text-transform: uppercase; }
+.bj-desc { font-family: Georgia, serif; font-size: max(9px, 2.25cqw); line-height: 1.22; color: #314d38; }
+.bj-pie { display: flex; align-items: center; gap: 1.5cqw; min-width: 0; border-top: 1px solid rgb(49 95 67 / 0.42); padding-top: 0.55cqw; }
+.bj-serial { flex-shrink: 0; font-family: Georgia, serif; font-size: max(7px, 1.7cqw); font-weight: 700; letter-spacing: 0.12em; color: #315f43; }
+.bj-micro { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; font-size: max(5px, 1.1cqw); font-weight: 700; letter-spacing: 0.16em; color: rgb(49 95 67 / 0.6); }
+.bj-firma { height: max(14px, 3.8cqw); width: auto; max-width: 22%; filter: brightness(0) saturate(100%) invert(24%) sepia(19%) saturate(1155%) hue-rotate(91deg) brightness(90%) contrast(92%); mix-blend-mode: multiply; }
+.bj-sticker { flex: 0 0 auto; width: max(23px, 6.4cqw); height: max(23px, 6.4cqw); filter: drop-shadow(0 1px 1px rgb(0 0 0 / 0.22)); }
+.bj-billete[data-sel="true"], .bj-tarjeta[data-sel="true"] { box-shadow: 0 0 0 2px #c7d7a8, 0 0 28px 2px rgb(133 177 119 / 0.35), 0 18px 36px -14px rgb(0 0 0 / 0.85); }
+.bj-billete:focus-visible, .bj-tarjeta:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.bj-billete:active, .bj-tarjeta:active { transform: scale(0.985); }
+@media (hover: hover) {
+  .bj-billete:hover, .bj-tarjeta:hover { transform: translateY(-5px) rotateX(3deg) rotateY(-3deg); }
+  .bj-billete:hover .bj-reflejo, .bj-tarjeta:hover .bj-reflejo { background-position: -30% 0; }
+}
+@media (prefers-reduced-motion: no-preference) { .bj-cinta::after { animation: bj-cinta 6s ease-in-out infinite; } }
+@keyframes bj-cinta { 0%, 55% { background-position: 0 150%; } 100% { background-position: 0 -50%; } }
+@media (prefers-reduced-motion: reduce) { .bj-billete, .bj-tarjeta, .bj-reflejo { transition: none; } .bj-billete:hover, .bj-tarjeta:hover { transform: none; } }
+/* Tarjetas conceptuales JP Black Gold: estética de colección, no medio de pago. */
+.bj-tarjeta {
+  display: flex; flex-direction: column; justify-content: space-between; gap: 3cqw; aspect-ratio: 1.586 / 1; padding: 5.2cqw; border-radius: 1.1rem; color: #f4e3c8;
+  background: radial-gradient(120% 90% at 85% 0%, rgb(189 167 122 / 0.3), transparent 55%), repeating-linear-gradient(100deg, rgb(255 255 255 / 0.035) 0 2px, transparent 2px 5px), linear-gradient(145deg, #29282a, #050506 60%, #171619);
+  box-shadow: inset 0 0 0 1px rgb(189 167 122 / 0.8), inset 0 1px 0 rgb(255 255 255 / 0.25), 0 24px 44px -18px rgb(0 0 0 / 0.9);
+}
+.bj-tarjeta::before { content: ""; position: absolute; inset: 5px; border: 1px solid rgb(232 195 185 / 0.2); border-radius: calc(1.1rem - 4px); pointer-events: none; }
+.bj-oro { background: linear-gradient(180deg, #fff0c9, #d9b66a 45%, #8b6f3d); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.bj-tarjeta-cab, .bj-tarjeta-medio, .bj-tarjeta-pie { display: flex; align-items: center; justify-content: space-between; gap: 4cqw; min-width: 0; }
+.bj-tarjeta-logo img { height: max(18px, 6cqw); width: auto; }
+.bj-tarjeta-edicion { color: rgb(244 227 200 / 0.62); font-size: max(7px, 1.8cqw); letter-spacing: 0.18em; text-align: right; text-transform: uppercase; }
+.bj-chip { width: max(38px, 12cqw); height: auto; flex-shrink: 0; filter: drop-shadow(0 2px 3px rgb(0 0 0 / 0.45)); }
+.bj-tarjeta-valor { display: flex; flex-direction: column; align-items: flex-end; min-width: 0; text-align: right; }
+.bj-tarjeta-cifra { font-family: var(--font-display); font-size: max(32px, 11cqw); font-weight: 800; line-height: 1; white-space: nowrap; text-transform: uppercase; }
+.bj-tarjeta-cifra-propuesta { font-size: max(17px, 5.8cqw); letter-spacing: 0.04em; }
+.bj-tarjeta-nombre { max-width: 100%; font-size: max(9px, 2.5cqw); font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--bj-rosa); }
+.bj-tarjeta-desc { font-size: max(10px, 2.35cqw); line-height: 1.35; color: #eadbc0; }
+.bj-tarjeta-numero { font-size: max(8px, 2.1cqw); letter-spacing: 0.16em; color: #d9b66a; white-space: nowrap; }
+.bj-tarjeta-tag { font-size: max(7px, 1.8cqw); letter-spacing: 0.13em; text-transform: uppercase; color: rgb(244 227 200 / 0.7); }
+.bj-tarjeta-firma { width: auto; height: max(14px, 4cqw); max-width: 20%; object-fit: contain; filter: brightness(0) saturate(100%) invert(79%) sepia(20%) saturate(530%) hue-rotate(326deg) brightness(94%) contrast(87%); opacity: 0.9; }
+/* Condiciones en formato de documento financiero oscuro. */
+.bj-doc {
+  position: relative; isolation: isolate; padding: clamp(1rem, 3vw, 1.75rem); border-radius: 0.8rem; color: #f4e3c8;
+  background: radial-gradient(100% 120% at 100% 0%, rgb(189 167 122 / 0.13), transparent 55%), linear-gradient(135deg, #17151a, #08080a 65%, #211a24);
+  border: 1px solid rgb(189 167 122 / 0.75);
+  box-shadow: inset 0 0 0 4px rgb(189 167 122 / 0.08), inset 0 1px 0 rgb(255 255 255 / 0.12), 0 18px 36px -16px rgb(0 0 0 / 0.8);
+}
+.bj-doc::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: var(--bj-ruido); mix-blend-mode: screen; opacity: 0.08; border-radius: inherit; }
+.bj-doc-cab { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; }
+.bj-doc .bj-logo img { height: 1.6rem; width: auto; }
+.bj-doc .bj-num { color: var(--bj-rosa); }
+.bj-doc-titulo { margin: 1rem 0 0.9rem; font-family: var(--font-display); font-size: clamp(1.25rem, 4.4vw, 1.9rem); font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: #f8f1e2; }
+.bj-doc-resumen { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+.bj-doc-resumen div { display: flex; flex-direction: column; padding: 0.7rem 0.9rem; border-radius: 0.4rem; background: linear-gradient(135deg, #2a2030, #151218); color: #f4e3c8; border: 1px solid rgb(189 167 122 / 0.65); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.08); }
+.bj-doc-resumen strong { font-family: var(--font-display); font-size: clamp(1.5rem, 5vw, 2.1rem); line-height: 1; color: #e8c3b9; }
+.bj-doc-resumen span { font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: #d8cbb8; }
+.bj-clausulas { margin: 1rem 0 0; padding: 0; list-style: none; }
+.bj-clausulas li { display: grid; grid-template-columns: 6.2rem minmax(0, 1fr); gap: 0.9rem; padding: 0.7rem 0; border-top: 1px dashed rgb(189 167 122 / 0.35); font-size: 0.95rem; line-height: 1.4; color: #eee5d8; }
+.bj-clausula-n { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #8d9d83; padding-top: 0.2rem; }
+.bj-doc-pie { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-top: 0.75rem; }
+.bj-sello { width: 4.5rem; height: 4.5rem; color: var(--bj-oro); opacity: 0.8; transform: rotate(-12deg); }
+.bj-doc-firma { display: flex; flex-direction: column; align-items: center; gap: 0.25rem; font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--bj-rosa); }
+.bj-doc-firma .bj-firma { height: 2.2rem; }
+@container (max-width: 330px) {
+  .bj-lema { letter-spacing: .08em; }
+  .bj-cuerpo { grid-template-columns: 24cqw 1.2cqw minmax(0, 1fr); gap: 1.4cqw; }
+  .bj-nombre { font-size: max(9px, 2.5cqw); }
+  .bj-valor { font-size: max(22px, 7.7cqw); }
+  .bj-desc { font-size: max(8px, 2cqw); }
+  .bj-micro { display: none; }
+}
+@media (max-width: 480px) { .bj-clausulas li { grid-template-columns: 1fr; gap: 0.2rem; } }
+
+/* ── Colección 2027 v2: grabados por personaje, placas, metal y relieve ── */
+.bj-billete { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+.bj-papel { background-image: var(--bj-ruido), radial-gradient(ellipse at center, #f8f6e9 0%, #e8edda 70%, #d5e0c8 100%); background-blend-mode: multiply, normal; }
+.bj-escena { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; color: #315f43; opacity: 0.5; pointer-events: none; }
+.bj-esquinas { position: absolute; inset: 0.5cqw; z-index: 0; width: calc(100% - 1cqw); height: calc(100% - 1cqw); color: #315f43; opacity: 0.55; pointer-events: none; }
+.bj-placa { align-self: flex-start; padding: 0.35cqw 1.6cqw; border: 1px solid currentColor; border-radius: 0.2rem; font-family: Georgia, serif; font-size: max(8px, 2cqw); font-weight: 800; letter-spacing: 0.22em; color: #f4f0df; background: linear-gradient(180deg, #2f5a40, #183d2b); box-shadow: inset 0 0 0 1px #d8c99f, 0 1px 2px rgb(0 0 0 / .3); white-space: nowrap; }
+.bj-fajo { flex: 0 0 auto; width: max(26px, 7cqw); height: auto; color: #d8b85f; }
+.bj-medallon::after { content: ""; position: absolute; inset: -1.2cqw; border: 1px solid rgb(49 95 67 / .6); border-radius: inherit; background: repeating-conic-gradient(from 0deg, rgb(49 95 67 / .35) 0 1deg, transparent 1deg 6deg); mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2px)); pointer-events: none; }
+.bj-retrato[data-encuadre="1"] { transform: scaleX(-1) scale(1.12) translateY(3%); }
+.bj-retrato[data-encuadre="2"] { transform: scale(1.22) translateY(8%); }
+.bj-papel > :not(.bj-escena):not(.bj-esquinas):not(.bj-reflejo) { position: relative; z-index: 1; }
+.bj-reflejo { background-position: var(--gx, 130%) 0; }
+
+/* Identidad Tony Montana: papel carbón, verde profundo y tinta dorada. */
+.bj-billete[data-pj="montana"] { color: #e8d49a; background: var(--bj-guil-c) 0 0 / 48px 24px, linear-gradient(135deg, #0d0f0e, #1c2a22 55%, #070908); box-shadow: inset 0 1px 0 rgb(255 255 255 / .22), inset 0 0 0 1px #8a7440, 0 0 0 1px #000, 0 18px 36px -14px rgb(0 0 0 / .9); }
+.bj-billete[data-pj="montana"] .bj-papel { background-image: var(--bj-ruido), radial-gradient(ellipse at 30% 40%, #22352b 0%, #121b16 65%, #0a0f0c 100%); box-shadow: inset 0 0 0 1px #b9a66c, inset 0 0 0 3px #101a14, inset 0 0 0 4px rgb(185 166 108 / .6), inset 0 0 0 7px rgb(185 166 108 / .12); }
+.bj-billete[data-pj="montana"] .bj-papel::before { border-color: rgb(185 166 108 / .5); opacity: .12; filter: invert(1) sepia(1) saturate(2); }
+.bj-billete[data-pj="montana"] .bj-papel::after { color: rgb(232 212 154 / .06); }
+.bj-billete[data-pj="montana"] .bj-escena, .bj-billete[data-pj="montana"] .bj-esquinas, .bj-billete[data-pj="montana"] .bj-roseta { color: #c9b26a; }
+.bj-billete[data-pj="montana"] .bj-escena { opacity: .55; }
+.bj-billete[data-pj="montana"] .bj-cab, .bj-billete[data-pj="montana"] .bj-pie { border-color: rgb(185 166 108 / .45); }
+.bj-billete[data-pj="montana"] .bj-lema, .bj-billete[data-pj="montana"] .bj-serial { color: #c9b26a; }
+.bj-billete[data-pj="montana"] .bj-micro { color: rgb(201 178 106 / .6); }
+.bj-billete[data-pj="montana"] .bj-placa { color: #14100a; background: linear-gradient(180deg, #f1dc9a, #b9962f); box-shadow: inset 0 0 0 1px #5d4a16, 0 1px 2px rgb(0 0 0 / .5); }
+.bj-billete[data-pj="montana"] .bj-nombre { color: #e8d49a; }
+.bj-billete[data-pj="montana"] .bj-valor { color: #f3e2a8; text-shadow: 0 1px 0 #000, 0 0 14px rgb(201 178 106 / .35); }
+.bj-billete[data-pj="montana"] .bj-valor small { color: #c9b26a; }
+.bj-billete[data-pj="montana"] .bj-desc { color: #d9ccaa; }
+.bj-billete[data-pj="montana"] .bj-medallon { background: repeating-radial-gradient(circle, #2b3e32 0 2px, #162219 3px 4px); border-color: #c9b26a; box-shadow: 0 0 0 2px #0a0f0c, 0 0 0 3px #8a7440; }
+.bj-billete[data-pj="montana"] .bj-medallon::after { border-color: rgb(201 178 106 / .6); background: repeating-conic-gradient(from 0deg, rgb(201 178 106 / .4) 0 1deg, transparent 1deg 6deg); }
+.bj-billete[data-pj="montana"] .bj-cinta { background: repeating-linear-gradient(180deg, #8a7440 0 3px, #1a261e 3px 6px, #c9b26a 6px 9px); }
+.bj-billete[data-pj="montana"] .bj-firma { filter: brightness(0) saturate(100%) invert(80%) sepia(30%) saturate(500%) hue-rotate(5deg) brightness(95%); mix-blend-mode: normal; }
+.bj-billete[data-pj="montana"] .bj-retrato { filter: saturate(.85) contrast(1.1); }
+
+/* Black Gold: metal cepillado, bordes dorados y destello del chip. */
+.bj-tarjeta { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); background: radial-gradient(120% 90% at 85% 0%, rgb(201 170 95 / .38), transparent 55%), repeating-linear-gradient(90deg, rgb(255 255 255 / .05) 0 1px, transparent 1px 3px), repeating-linear-gradient(45deg, rgb(255 255 255 / .025) 0 2px, rgb(0 0 0 / .25) 2px 4px), linear-gradient(145deg, #2b2a2c, #050506 60%, #1a191c); box-shadow: inset 0 0 0 1.5px #c9a95e, inset 0 0 0 3px #0a0a0b, inset 0 0 0 4px rgb(201 169 94 / .35), 0 24px 44px -18px rgb(0 0 0 / .9); }
+.bj-tarjeta-marca { font-family: var(--font-display); font-size: max(11px, 3.6cqw); font-weight: 800; letter-spacing: 0.32em; background: linear-gradient(180deg, #fff0c9, #d9b66a 50%, #8b6f3d); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.bj-tarjeta-medio { position: relative; }
+.bj-brillo-chip { position: absolute; left: 5.2cqw; top: 30%; width: 12cqw; height: 9cqw; pointer-events: none; background: linear-gradient(110deg, transparent 35%, rgb(255 244 205 / .85) 50%, transparent 65%); background-size: 250% 100%; background-position: 140% 0; mix-blend-mode: overlay; border-radius: 6px; }
+@media (prefers-reduced-motion: no-preference) {
+  .bj-brillo-chip { animation: bj-brillo 5s ease-in-out infinite; }
+  .bj-tarjeta .bj-reflejo { animation: bj-barrido 7s ease-in-out infinite; }
+}
+@keyframes bj-brillo { 0%, 60% { background-position: 140% 0; } 100% { background-position: -40% 0; } }
+@keyframes bj-barrido { 0%, 55% { background-position: 130% 0; } 100% { background-position: -30% 0; } }
+@media (hover: hover) { .bj-billete:hover, .bj-tarjeta:hover { transform: perspective(900px) translateY(-5px) rotateX(var(--rx, 3deg)) rotateY(var(--ry, -3deg)); } }
+@media (prefers-reduced-motion: reduce) { .bj-billete, .bj-billete:hover, .bj-tarjeta, .bj-tarjeta:hover { transform: none; } }
+
+/* Rider técnico 2027: acordeón único, catálogo fotográfico contenido y móvil-first. */
+.rider-expand {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: grid-template-rows 560ms cubic-bezier(.2,.75,.2,1), opacity 360ms ease, transform 420ms ease;
+  overflow-anchor: none;
+}
+.rider-expand-abierto {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  transform: translateY(0);
+}
+.rider-expand-inner { min-height: 0; overflow: hidden; }
+.rider-expand-cerrado .rider-expand-inner { visibility: hidden; }
+.rider-expand-abierto .rider-expand-inner { visibility: visible; }
+.rider-toggle { -webkit-tap-highlight-color: transparent; }
+.rider-producto { min-width: 0; }
+.rider-producto-foto img { transition: transform 420ms cubic-bezier(.2,.75,.2,1); }
+@media (hover: hover) {
+  .rider-producto:hover .rider-producto-foto img { transform: scale(1.035); }
+}
+@media (max-width: 420px) {
+  .rider-expand-inner { padding-top: .65rem; }
+  .rider-producto { padding: .55rem; }
+  .rider-producto-foto { aspect-ratio: 1.2 / 1; padding: .35rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rider-expand, .rider-producto-foto img { transition: none; transform: none; }
+}
+
+/* ── Condiciones de contratación: foto de JP como fondo, viñeta y liquid glass ── */
+.bj-doc {
+  background: #0a0709;
+  border: 1px solid rgb(255 255 255 / 0.32);
+  overflow: hidden; container-type: inline-size;
+  box-shadow:
+    inset 0 1.5px 0 rgb(255 255 255 / 0.5),
+    inset 0 -1.5px 0 rgb(255 255 255 / 0.12),
+    inset 0 0 0 5px rgb(255 255 255 / 0.03),
+    0 22px 44px -18px rgb(0 0 0 / 0.85);
+}
+/* Foto: el rostro queda en la zona clara del centro. */
+.bj-doc::before {
+  content: ""; position: absolute; inset: 0; z-index: -2; pointer-events: none; border-radius: inherit;
+  background: url("/jp-dj-condiciones.webp") 50% 0% / 100% auto no-repeat;
+  transform: scale(1.04);
+}
+/* Viñeta: esquinas oscuras, centro limpio y claro (sustituye el ruido anterior). */
+.bj-doc::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; border-radius: inherit;
+  mix-blend-mode: normal; opacity: 1;
+  background:
+    radial-gradient(ellipse 72% 62% at 50% 40%, transparent 0%, transparent 38%, rgb(6 3 8 / 0.55) 78%, rgb(4 2 6 / 0.92) 100%),
+    linear-gradient(180deg, rgb(6 3 8 / 0.35), transparent 28%, transparent 62%, rgb(6 3 8 / 0.5));
+}
+.bj-doc-titulo { text-shadow: 0 2px 14px rgb(0 0 0 / 0.65); }
+.bj-doc .bj-num { text-shadow: 0 1px 8px rgb(0 0 0 / 0.7); }
+/* Cristal líquido en tarjetas y lista de cláusulas */
+.bj-doc-resumen div,
+.bj-clausulas {
+  background:
+    radial-gradient(120% 90% at 0% 0%, rgb(255 255 255 / 0.2), transparent 55%),
+    linear-gradient(145deg, rgb(255 255 255 / 0.1), rgb(14 6 18 / 0.46) 70%);
+  border: 1px solid rgb(255 255 255 / 0.3);
+  backdrop-filter: blur(5px) saturate(150%);
+  -webkit-backdrop-filter: blur(5px) saturate(150%);
+  box-shadow:
+    inset 0 1.5px 0 rgb(255 255 255 / 0.5),
+    inset 0 -1px 0 rgb(255 255 255 / 0.1),
+    inset 0 0 24px rgb(255 255 255 / 0.05),
+    0 10px 26px -12px rgb(0 0 0 / 0.7);
+}
+.bj-doc-resumen div { border-radius: 0.9rem; }
+.bj-clausulas { margin-top: 1rem; padding: 0.15rem 1rem; border-radius: 1.1rem; }
+.bj-clausulas li:first-child { border-top: 0; }
+.bj-clausulas li { border-top-color: rgb(255 255 255 / 0.2); color: #fff6ea; }
+.bj-clausula-n { color: #d9e3cf; }
+.bj-doc-resumen strong { color: #ffd3c8; }
+.bj-sello, .bj-doc-firma { filter: drop-shadow(0 1px 6px rgb(0 0 0 / 0.7)); }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .bj-doc-resumen div, .bj-clausulas { background-color: rgb(20 12 24 / 0.7); }
+}
+
+/* Ventana libre para el rostro: el cristal empieza debajo de la cara. */
+.bj-doc-resumen { margin-top: 34cqw; }
+.bj-doc::after {
+  background:
+    radial-gradient(ellipse 72% 62% at 50% 28%, transparent 0%, transparent 38%, rgb(6 3 8 / 0.55) 78%, rgb(4 2 6 / 0.92) 100%),
+    linear-gradient(180deg, rgb(6 3 8 / 0.4), transparent 22%, transparent 52%, rgb(6 3 8 / 0.85) 82%);
+}
+.bj-doc::before {
+  -webkit-mask-image: linear-gradient(180deg, #000 0, #000 78cqw, transparent 100cqw);
+  mask-image: linear-gradient(180deg, #000 0, #000 78cqw, transparent 100cqw);
+}
+
+/* ===== Fluidez en Android =====
+   Solo se aplica en Android (atributo puesto en routes/__root.tsx); PC y iPhone no cambian.
+   Las animaciones se mantienen: se reduce únicamente el trabajo de pintado. */
+
+/* Biografía: en el original, la tarjeta de vidrio desenfoca la foto en cada fotograma del scroll.
+   Aquí se funde la foto nítida con una copia ya desenfocada: se ve casi igual y cuesta mucho menos.
+   Si cambias la foto, regenera jp-bio-sticker-difuso.webp. */
+:root[data-jp-android] .bio-fondo img { opacity: calc(1 - var(--bio-subida)); }
+:root[data-jp-android] .bio-fondo::after {
+  --ancho: min(106vw, calc((100svh - 8.5rem) * 1.2));
+  content: ""; position: absolute; left: 50%; top: calc(8.5rem - var(--ancho) * 0.0309);
+  width: calc(var(--ancho) * 1.0617); aspect-ratio: 619 / 1197; translate: -50% 0;
+  background: url("/jp-bio-sticker-difuso.webp") center / 100% 100% no-repeat;
+  opacity: var(--bio-subida);
+}
+
+/* Cristal: el desenfoque en vivo detrás de cada tarjeta es lo que más pesa al desplazarse.
+   Se conservan color, brillo, bordes y sombras; la cabecera, la barra flotante y las ventanas emergentes no cambian. */
+:root[data-jp-android] .jp-escena :is(.glass, .cristal-sub, .banner-social, .titulo-cristal, .jp-luz-tarjeta,
+  .bio-tarjeta, .bio-marq, .redes-tarjeta, .jp-prop-cristal, .campo-cristal, .social-cristal, .foto-circulo,
+  .logo-cristal, main [class*="backdrop-blur"]):not(header *, .barra-inferior, .barra-inferior *) {
+  -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+}
+:root[data-jp-android] .jp-escena .glass::after { mix-blend-mode: normal; }
